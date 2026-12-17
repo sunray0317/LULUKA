@@ -34,8 +34,17 @@ html{scrollbar-gutter:stable}
 @media(max-width:900px){:root{--portfolio-gutter:32px}}
 @media(max-width:600px){:root{--portfolio-gutter:20px;--portfolio-gap:8px}}
 @media(prefers-reduced-motion:reduce){.visual-window img{transition:none}}
-.culture-project{--row-columns:minmax(0,0.7067779960707269fr) minmax(0,1.0fr) minmax(0,1.3278008298755186fr) minmax(0,1.3278008298755186fr)}
+.culture-project{--row-columns:minmax(0,0.7067779960707269fr) repeat(2,minmax(0,.75fr)) minmax(0,1.3278008298755186fr)}
 .art-culture-0{--image-ratio:0.7067779960707269}
-.art-culture-1{--image-ratio:1.0}
-.art-culture-2{--image-ratio:1.3278008298755186}
+.art-culture-1,.art-culture-2{--image-ratio:.75}
 .art-culture-3{--image-ratio:1.3278008298755186}
+.teachers-grid{display:grid;grid-template:repeat(2,minmax(0,1fr))/repeat(2,minmax(0,1fr))}
+.teachers-grid svg{position:absolute}
+.teachers-grid span{overflow:hidden;position:relative}
+.teachers-grid span img{position:absolute;width:200%;height:200%;object-fit:fill}
+.portrait-0{filter:url(#portrait-0)}
+.portrait-1{filter:url(#portrait-1)}
+.portrait-2{filter:url(#portrait-2)}
+.portrait-3{filter:url(#portrait-3)}
+.portrait-1 img,.portrait-3 img{right:0}
+.portrait-2 img,.portrait-3 img{bottom:0}

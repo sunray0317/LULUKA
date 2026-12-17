@@ -775,57 +775,6 @@
         }
       ]
     },
-    "/visual-design/culture-2025/art/icons.webp": {
-      "width": 720,
-      "height": 720,
-      "originalBytes": 1108424,
-      "sourceSHA256": "5e5dbc5928b119f02ce87cc6294d5f3e3f11810eb4a54f54be272ea0f2beac6a",
-      "variants": [
-        {
-          "url": "/brands/assets/portfolio-media/5e5dbc5928b1-176.webp",
-          "width": 176,
-          "bytes": 178606
-        },
-        {
-          "url": "/brands/assets/portfolio-media/5e5dbc5928b1-360.webp",
-          "width": 360,
-          "bytes": 445052
-        },
-        {
-          "url": "/brands/assets/portfolio-media/5e5dbc5928b1-500.webp",
-          "width": 500,
-          "bytes": 657548
-        }
-      ]
-    },
-    "/visual-design/culture-2025/art/academy.webp": {
-      "width": 1600,
-      "height": 1205,
-      "originalBytes": 2497598,
-      "sourceSHA256": "519fc7e917db67f8fe07557c9082170cebb902e7fe6e61c6005c237b0376c084",
-      "variants": [
-        {
-          "url": "/brands/assets/portfolio-media/519fc7e917db-240.webp",
-          "width": 240,
-          "bytes": 15002
-        },
-        {
-          "url": "/brands/assets/portfolio-media/519fc7e917db-480.webp",
-          "width": 480,
-          "bytes": 47870
-        },
-        {
-          "url": "/brands/assets/portfolio-media/519fc7e917db-800.webp",
-          "width": 800,
-          "bytes": 110956
-        },
-        {
-          "url": "/brands/assets/portfolio-media/519fc7e917db-1080.webp",
-          "width": 1080,
-          "bytes": 175304
-        }
-      ]
-    },
     "/visual-design/culture-2025/art/teachers.webp": {
       "width": 1600,
       "height": 1205,
@@ -851,6 +800,52 @@
           "url": "/brands/assets/portfolio-media/ae833e0bfdc2-1080.webp",
           "width": 1080,
           "bytes": 75594
+        }
+      ]
+    },
+    "/visual-design/culture-2025/art/scroll-brush.webp": {
+      "width": 540,
+      "height": 720,
+      "originalBytes": 625160,
+      "sourceSHA256": "5ec8f97c1e15b82dd5b4354a811cc7af7735970b315844a67dc0ebbccf8f3218",
+      "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/5ec8f97c1e15-162.webp",
+          "width": 162,
+          "bytes": 78112
+        },
+        {
+          "url": "/brands/assets/portfolio-media/5ec8f97c1e15-300.webp",
+          "width": 300,
+          "bytes": 143504
+        },
+        {
+          "url": "/brands/assets/portfolio-media/5ec8f97c1e15-408.webp",
+          "width": 408,
+          "bytes": 198006
+        }
+      ]
+    },
+    "/visual-design/culture-2025/art/pads-fan.webp": {
+      "width": 540,
+      "height": 720,
+      "originalBytes": 1395298,
+      "sourceSHA256": "d3113744f650e84a40238c7e49a1dfa1d513be7961f724c8bc3b941048c31436",
+      "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/d3113744f650-162.webp",
+          "width": 162,
+          "bytes": 124306
+        },
+        {
+          "url": "/brands/assets/portfolio-media/d3113744f650-300.webp",
+          "width": 300,
+          "bytes": 259822
+        },
+        {
+          "url": "/brands/assets/portfolio-media/d3113744f650-408.webp",
+          "width": 408,
+          "bytes": 379426
         }
       ]
     }
