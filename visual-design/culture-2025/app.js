@@ -17,7 +17,7 @@ const home=$('#home'),album=$('#album'),light=$('#light')
 $("#top").onclick=()=>{window.scrollTo({top:0,behavior:reduce.matches?"instant":"smooth"});$(".course").focus({preventScroll:true})}
 const reduce=matchMedia('(prefers-reduced-motion: reduce)')
 let paused=reduce.matches,course=0,frame=0,detailStart=0,last=performance.now(),time=0
-const triggers=[0,0,0,0], tiles=[]
+const starts=[0,9,18,23].map(offset=>.85+offset/60), tiles=[]
 function button(name,fn){
  const el=document.createElement('button');el.textContent=name;el.onclick=fn;return el
 }
@@ -25,29 +25,27 @@ courses.forEach(({name},i)=>{
  const el=button('',()=>openCourse(i))
  el.className='course'; el.style.setProperty('--i',i);el.setAttribute('aria-label',name+'，開啟相簿')
  el.innerHTML='<canvas width="540" height="540" aria-hidden="true"></canvas><span class="name"><img src="art/name'+i+'.svg" alt="'+name+'"><span class="plus"></span></span>'
- const replay=()=>{if(!paused)triggers[i]=time}
+ const replay=()=>{if(!paused)starts[i]=time}
  el.addEventListener('pointerenter',replay);el.addEventListener('focus',replay)
  $('#courses').append(el);tiles.push(el.querySelector('canvas'))
  $('#chooser').append(button(name,()=>openCourse(i)))
 })
-function mark(cv,i,t){
+function mark(cv,i,seconds){
+ const frameIndex=paused?0:Math.floor(Math.max(0,seconds)*60)%120
+ const key=i+'-'+frameIndex
+ if(cv.dataset.frame===key)return
  const c=cv.getContext('2d'),w=cv.width
- c.clearRect(0,0,w,w);drawMark(c,i,paused?null:t,w/2,w/2,w)
+ c.clearRect(0,0,w,w)
+ drawCourseIcon(c,i,frameIndex,w/2,w/2,w)
+ cv.dataset.frame=key
 }
 function animate(now){
- if(!paused&&!light.open&&!document.hidden)time+=Math.min(.09,(now-last)/1000)
- last=now
- if(album.open){
-  const t=(time-detailStart)%6
-  mark($('.intro canvas'),course,t>2.5&&t<4.5?null:t>=4.5?t-2:t)
- }else{
-  tiles.forEach((cv,i)=>{
-   const loop=(time-1-i*.36+12)%12
-   const t=triggers[i]&&time-triggers[i]<2.5?time-triggers[i]:loop>=10.5&&time>5?loop-8:loop
-   const moving=t<2.5||(t<4&&loop>=10.5)
-   if(moving||cv.dataset.still!=='yes'){mark(cv,i,moving?t:null);cv.dataset.still=moving?'no':'yes'}
-  })
+ if(!paused&&!light.open&&!document.hidden){
+  time+=Math.min(.09,(now-last)/1000)
+  if(album.open)mark($('.intro canvas'),course,time-detailStart)
+  else tiles.forEach((cv,i)=>mark(cv,i,time-starts[i]))
  }
+ last=now
  if(!paused)requestAnimationFrame(animate)
 }
 function pauseControl(){
@@ -55,7 +53,7 @@ function pauseControl(){
  $('#pause').setAttribute('aria-label',label);$('#pause').title=label
  $('#pause').classList.toggle('off',paused)
  home.classList.toggle('paused',paused&&!reduce.matches)
- tiles.forEach((cv,i)=>{mark(cv,i,null);cv.dataset.still='no'})
+ tiles.forEach((cv,i)=>mark(cv,i,0))
  if(!paused){last=performance.now();requestAnimationFrame(animate)}
 }
 $('#pause').onclick=()=>{paused=!paused;pauseControl()}
@@ -69,7 +67,7 @@ function openCourse(i){
   const b=button('',()=>show(n));b.setAttribute('aria-label','第 '+(n+1)+' 張，'+caption)
   b.innerHTML='<img src="photo/'+i+'-'+n+'-s.webp" alt="">';return b
  }))
- mark($('.intro canvas'),i,null)
+ mark($('.intro canvas'),i,0)
  if(!album.open)album.showModal()
  album.scrollTop=0;show(0)
 }
