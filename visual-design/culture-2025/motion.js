@@ -78,7 +78,6 @@ function fan(c,t){
  const u=ease((t-.36)/1.32)-ease((t-2.53)/1.12)
  const pivot=[-.082,41.29], spread=.987
  const left=-.08-(spread-.08)*u, right=left+2*spread*u
- const unit=(a,r)=>[r*Math.sin(a),-r*Math.cos(a)]
  const hinge=(theta)=>{c.translate(...pivot);c.rotate(theta);c.translate(-pivot[0],-pivot[1])}
  const guard=(angle,front)=>{
   c.save();c.translate(...pivot);c.rotate(angle)
@@ -91,11 +90,7 @@ function fan(c,t){
  if(u>=.99999){paint(c,3);return}
  c.save();c.globalAlpha*=1-ease((u-.88)/.12)
  guard(left,false)
- // The still-stacked pleats extend above the guard until released.
- c.save();c.translate(...pivot);c.rotate(right)
- c.beginPath();c.moveTo(-2,-68);c.lineTo(-3.1,-91);c.lineTo(3.1,-91);c.lineTo(2,-68)
- c.fillStyle='#fff';c.fill();c.strokeStyle=ink;c.lineWidth=2.8;c.stroke()
- c.restore();c.restore()
+ c.restore()
  if(u>.00001){
   const rot=left+spread
   c.save();hinge(rot)
@@ -106,8 +101,16 @@ function fan(c,t){
    c.arc(...pivot,116,a-pi/2,b-pi/2);c.closePath();c.clip()
   }
   if(edge>-.98){
-   clipWedge(-1.08,edge+.008)
+   clipWedge(-1.08,edge)
+   // Trim the released paper flush with the leading guard.
+   const cap=new Path2D()
+   cap.moveTo(...pivot)
+   for(const [offset,r] of [[-2.2,116],[-1.3,116],[-.64,98],[-.38,88],[-.19,82],[.01,74]]){
+    cap.lineTo(pivot[0]+r*Math.sin(edge+offset),pivot[1]-r*Math.cos(edge+offset))
+   }
+   c.clip(cap)
    paint(c,3,0,7406)
+   c.clip(paths[3][0].p);c.lineWidth=7;c.strokeStyle=ink;c.stroke(cap)
   }
   c.restore()
   if(u>.94){c.save();c.globalAlpha*=ease((u-.94)/.06);paint(c,3);c.restore()}

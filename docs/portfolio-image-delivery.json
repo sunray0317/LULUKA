@@ -778,23 +778,23 @@
     "/visual-design/culture-2025/art/icons.webp": {
       "width": 640,
       "height": 640,
-      "originalBytes": 958474,
-      "sourceSHA256": "9eacafbc404931daaf8a8ce6ae4886d9bed81db910b74d5e113335595e16ab80",
+      "originalBytes": 943570,
+      "sourceSHA256": "4afeb6b373e09f8b4bccdf818be9c988ad499db68a1de2db4ee75c40f32f61f3",
       "variants": [
         {
-          "url": "/brands/assets/portfolio-media/9eacafbc4049-176.webp",
+          "url": "/brands/assets/portfolio-media/4afeb6b373e0-176.webp",
           "width": 176,
-          "bytes": 124694
+          "bytes": 123104
         },
         {
-          "url": "/brands/assets/portfolio-media/9eacafbc4049-360.webp",
+          "url": "/brands/assets/portfolio-media/4afeb6b373e0-360.webp",
           "width": 360,
-          "bytes": 295680
+          "bytes": 291836
         },
         {
-          "url": "/brands/assets/portfolio-media/9eacafbc4049-500.webp",
+          "url": "/brands/assets/portfolio-media/4afeb6b373e0-500.webp",
           "width": 500,
-          "bytes": 424302
+          "bytes": 420240
         }
       ]
     },
