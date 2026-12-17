@@ -86,7 +86,9 @@ def optimize_html(html, relative, delivery):
             article = before.rsplit('<article', 1)[-1]
             factor = 2 if 'artwork-crop' in before.rsplit('<figure', 1)[-1] else 1
             ratio = float(a.get('width', 1)) / float(a.get('height', 1))
-            if 'lifeline-project' in article:
+            if 'culture-project' in article:
+                total, gaps = 4.362379655821764, 3
+            elif 'lifeline-project' in article:
                 total, gaps = 5.396158809300389, 3
             elif 'scouts-project' in article:
                 total, gaps = 6.297436358904954, 3

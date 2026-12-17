@@ -746,6 +746,113 @@
           "bytes": 88422
         }
       ]
+    },
+    "/visual-design/culture-2025/art/print.webp": {
+      "width": 1439,
+      "height": 2036,
+      "originalBytes": 843386,
+      "sourceSHA256": "5019acdaa0bb78a710b83ddf3f4a163f215a10f258d0fd06d0d9b5765ec04aa2",
+      "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/5019acdaa0bb-240.webp",
+          "width": 240,
+          "bytes": 20540
+        },
+        {
+          "url": "/brands/assets/portfolio-media/5019acdaa0bb-480.webp",
+          "width": 480,
+          "bytes": 75484
+        },
+        {
+          "url": "/brands/assets/portfolio-media/5019acdaa0bb-800.webp",
+          "width": 800,
+          "bytes": 194716
+        },
+        {
+          "url": "/brands/assets/portfolio-media/5019acdaa0bb-1080.webp",
+          "width": 1080,
+          "bytes": 333676
+        }
+      ]
+    },
+    "/visual-design/culture-2025/art/icons.webp": {
+      "width": 640,
+      "height": 640,
+      "originalBytes": 958474,
+      "sourceSHA256": "9eacafbc404931daaf8a8ce6ae4886d9bed81db910b74d5e113335595e16ab80",
+      "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/9eacafbc4049-176.webp",
+          "width": 176,
+          "bytes": 124694
+        },
+        {
+          "url": "/brands/assets/portfolio-media/9eacafbc4049-360.webp",
+          "width": 360,
+          "bytes": 295680
+        },
+        {
+          "url": "/brands/assets/portfolio-media/9eacafbc4049-500.webp",
+          "width": 500,
+          "bytes": 424302
+        }
+      ]
+    },
+    "/visual-design/culture-2025/photo/1-0.webp": {
+      "width": 1600,
+      "height": 1205,
+      "originalBytes": 87956,
+      "sourceSHA256": "6fae011120fd4bcd457d75e6af2535a27802d74e6c07b8fa9d4d149149056fd8",
+      "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/6fae011120fd-240.webp",
+          "width": 240,
+          "bytes": 6000
+        },
+        {
+          "url": "/brands/assets/portfolio-media/6fae011120fd-480.webp",
+          "width": 480,
+          "bytes": 15574
+        },
+        {
+          "url": "/brands/assets/portfolio-media/6fae011120fd-800.webp",
+          "width": 800,
+          "bytes": 30280
+        },
+        {
+          "url": "/brands/assets/portfolio-media/6fae011120fd-1080.webp",
+          "width": 1080,
+          "bytes": 43104
+        }
+      ]
+    },
+    "/visual-design/culture-2025/photo/3-1.webp": {
+      "width": 1600,
+      "height": 1205,
+      "originalBytes": 106868,
+      "sourceSHA256": "443ebc28c21a27d3f9f90e0b3b6f68b0a082f04df9596497ad48993d145a637f",
+      "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/443ebc28c21a-240.webp",
+          "width": 240,
+          "bytes": 7816
+        },
+        {
+          "url": "/brands/assets/portfolio-media/443ebc28c21a-480.webp",
+          "width": 480,
+          "bytes": 19762
+        },
+        {
+          "url": "/brands/assets/portfolio-media/443ebc28c21a-800.webp",
+          "width": 800,
+          "bytes": 37682
+        },
+        {
+          "url": "/brands/assets/portfolio-media/443ebc28c21a-1080.webp",
+          "width": 1080,
+          "bytes": 53412
+        }
+      ]
     }
   },
   "backgrounds": {

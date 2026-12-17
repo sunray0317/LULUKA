@@ -26,7 +26,7 @@ def build():
             raise ValueError(f'Unsafe public path: {entry}')
         if any(part.startswith('.') or part.lower() in {'private', 'backups', 'docs', 'scripts', 'infra'} for part in relative.parts):
             raise ValueError(f'Nonpublic path: {entry}')
-        if relative.suffix.lower() not in ALLOWED_SUFFIXES and entry != 'CNAME':
+        if relative.suffix.lower() not in ALLOWED_SUFFIXES and entry not in {'CNAME', 'visual-design/culture-2025/art/poster.mp4'}:
             raise ValueError(f'Unsupported public file type: {entry}')
         source = ROOT / relative
         if any(p.is_symlink() for p in [source, *source.parents] if p != ROOT.parent):

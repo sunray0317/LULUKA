@@ -34,3 +34,8 @@ html{scrollbar-gutter:stable}
 @media(max-width:900px){:root{--portfolio-gutter:32px}}
 @media(max-width:600px){:root{--portfolio-gutter:20px;--portfolio-gap:8px}}
 @media(prefers-reduced-motion:reduce){.visual-window img{transition:none}}
+.culture-project{--row-columns:minmax(0,0.7067779960707269fr) minmax(0,1.0fr) minmax(0,1.3278008298755186fr) minmax(0,1.3278008298755186fr)}
+.art-culture-0{--image-ratio:0.7067779960707269}
+.art-culture-1{--image-ratio:1.0}
+.art-culture-2{--image-ratio:1.3278008298755186}
+.art-culture-3{--image-ratio:1.3278008298755186}
