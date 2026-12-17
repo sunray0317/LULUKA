@@ -798,59 +798,59 @@
         }
       ]
     },
-    "/visual-design/culture-2025/photo/1-0.webp": {
+    "/visual-design/culture-2025/art/academy.webp": {
       "width": 1600,
       "height": 1205,
-      "originalBytes": 87956,
-      "sourceSHA256": "6fae011120fd4bcd457d75e6af2535a27802d74e6c07b8fa9d4d149149056fd8",
+      "originalBytes": 2497598,
+      "sourceSHA256": "519fc7e917db67f8fe07557c9082170cebb902e7fe6e61c6005c237b0376c084",
       "variants": [
         {
-          "url": "/brands/assets/portfolio-media/6fae011120fd-240.webp",
+          "url": "/brands/assets/portfolio-media/519fc7e917db-240.webp",
           "width": 240,
-          "bytes": 6000
+          "bytes": 15002
         },
         {
-          "url": "/brands/assets/portfolio-media/6fae011120fd-480.webp",
+          "url": "/brands/assets/portfolio-media/519fc7e917db-480.webp",
           "width": 480,
-          "bytes": 15574
+          "bytes": 47870
         },
         {
-          "url": "/brands/assets/portfolio-media/6fae011120fd-800.webp",
+          "url": "/brands/assets/portfolio-media/519fc7e917db-800.webp",
           "width": 800,
-          "bytes": 30280
+          "bytes": 110956
         },
         {
-          "url": "/brands/assets/portfolio-media/6fae011120fd-1080.webp",
+          "url": "/brands/assets/portfolio-media/519fc7e917db-1080.webp",
           "width": 1080,
-          "bytes": 43104
+          "bytes": 175304
         }
       ]
     },
-    "/visual-design/culture-2025/photo/3-1.webp": {
+    "/visual-design/culture-2025/art/teachers.webp": {
       "width": 1600,
       "height": 1205,
-      "originalBytes": 106868,
-      "sourceSHA256": "443ebc28c21a27d3f9f90e0b3b6f68b0a082f04df9596497ad48993d145a637f",
+      "originalBytes": 1530818,
+      "sourceSHA256": "ae833e0bfdc2b9dceb4dff5738b5952e23addbe55bb7efaaaa446428d3670d27",
       "variants": [
         {
-          "url": "/brands/assets/portfolio-media/443ebc28c21a-240.webp",
+          "url": "/brands/assets/portfolio-media/ae833e0bfdc2-240.webp",
           "width": 240,
-          "bytes": 7816
+          "bytes": 12386
         },
         {
-          "url": "/brands/assets/portfolio-media/443ebc28c21a-480.webp",
+          "url": "/brands/assets/portfolio-media/ae833e0bfdc2-480.webp",
           "width": 480,
-          "bytes": 19762
+          "bytes": 29946
         },
         {
-          "url": "/brands/assets/portfolio-media/443ebc28c21a-800.webp",
+          "url": "/brands/assets/portfolio-media/ae833e0bfdc2-800.webp",
           "width": 800,
-          "bytes": 37682
+          "bytes": 54278
         },
         {
-          "url": "/brands/assets/portfolio-media/443ebc28c21a-1080.webp",
+          "url": "/brands/assets/portfolio-media/ae833e0bfdc2-1080.webp",
           "width": 1080,
-          "bytes": 53412
+          "bytes": 75594
         }
       ]
     }
