@@ -89,7 +89,7 @@ def optimize_html(html, relative, delivery):
             if 'culture-project' in article:
                 total, gaps = 3.5345788259462454, 3
             elif 'lifeline-project' in article:
-                total, gaps = 5.396158809300389, 3
+                total, gaps = 4.41743540504507, 3
             elif 'scouts-project' in article:
                 total, gaps = 6.297436358904954, 3
             else:

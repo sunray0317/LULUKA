@@ -14,13 +14,13 @@ html{scrollbar-gutter:stable}
 .project-grid:has(.artwork-button:focus-visible) .visual-window img{filter:brightness(.76)}.project-grid .artwork-button:focus-visible .visual-window img{filter:brightness(1)}
 .project-grid .artwork-button:active .visual-window img{filter:brightness(.84)}
 .artwork-crop img{position:absolute;width:200%;height:200%;object-fit:fill}.quadrant-0 img{left:0;top:0}.quadrant-3 img{left:-100%;top:-100%}
-.lifeline-project{--row-columns:minmax(0,1.778723404255319fr) minmax(0,0.7072446555819477fr) minmax(0,1.1314673452078032fr) minmax(0,1.778723404255319fr)}
+.lifeline-project{--row-columns:minmax(0,0.8fr) minmax(0,1.778723404255319fr) minmax(0,0.7072446555819477fr) minmax(0,1.1314673452078032fr)}
 .scouts-project{--row-columns:minmax(0,1fr) minmax(0,1.8672897196261682fr) minmax(0,1.4655797101449275fr) minmax(0,1.9645669291338583fr)}
 .election-project{--row-columns:minmax(0,0.3125fr) minmax(0,0.3125fr) minmax(0,0.7069729947601774fr) minmax(0,0.7146311970979444fr) minmax(0,1.748414376321353fr) minmax(0,0.4375fr)}
 .art-lifeline-key{--image-ratio:1.778723404255319}
 .art-lifeline-poster{--image-ratio:0.7072446555819477}
 .art-lifeline-display{--image-ratio:1.1314673452078032}
-.art-lifeline-detail{--image-ratio:1.778723404255319}
+.art-lifeline-motion{--image-ratio:0.8}
 .art-scouts-cover{--image-ratio:1}
 .art-scouts-forum{--image-ratio:1.8672897196261682}
 .art-scouts-youth{--image-ratio:1.4655797101449275}
