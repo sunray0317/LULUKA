@@ -848,6 +848,24 @@
           "bytes": 379426
         }
       ]
+    },
+    "/brands/assets/lifeline-motion-v5.webp": {
+      "variants": [
+        {
+          "url": "/brands/assets/lifeline-motion-v5-320.webp",
+          "width": 320,
+          "bytes": 70108
+        },
+        {
+          "url": "/brands/assets/lifeline-motion-v5.webp",
+          "width": 448,
+          "bytes": 86772
+        }
+      ],
+      "width": 448,
+      "height": 560,
+      "sourceSHA256": "639cf5e40cbaefc1a1a87e85c17d1ae29aa2bf2ca6207fd350674805fdba6f68",
+      "originalBytes": 86772
     }
   },
   "backgrounds": {

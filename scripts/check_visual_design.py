@@ -84,7 +84,7 @@ def check(root=None):
     for viewport, dpr in [(390, 2), (1440, 1), (1440, 2)]:
         gutter, gap = (20, 8) if viewport <= 600 else (32, 12) if viewport <= 900 else (48, 12)
         available = min(1680, viewport - gutter*2)
-        ratios = {'culture-project':(3.5345788259462454,3),'lifeline-project':(5.396158809300389,3),'scouts-project':(6.297436358904954,3),'election-project':(4.232518568179475,5)}
+        ratios = {'culture-project':(3.5345788259462454,3),'lifeline-project':(4.41743540504507,3),'scouts-project':(6.297436358904954,3),'election-project':(4.232518568179475,5)}
         requests = {}
         for image, row in delivered:
             source = image['data-original-src']
