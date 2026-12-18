@@ -93,3 +93,6 @@ footer{padding:12px 0;border-top:.5px solid #b8995c30;display:flex;align-items:c
 .pixel-card .card-art img{image-rendering:pixelated}
 .pixel-card .art-active{filter:none}
 @media(prefers-reduced-motion:reduce){.logo::after{animation:none;display:none}.brand-card,.brand-card h2,.brand-card p,.carousel-arrow,.carousel-arrow svg{transition:none}.brand-card,.brand-card::after,.brand-card .card-art{animation:none!important}.brand-card .card-art{filter:none}.brand-card::after{opacity:0}}
+
+.copper-marks{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(20px,3vw,48px) 0;width:min(94%,1280px);margin:48px auto 60px;padding-top:40px;border-top:1px solid #bd805345}.copper-marks img{width:16.666%;height:auto;padding:0 1.2%}@media(max-width:920px){.copper-marks img{width:25%;padding:0 2%}}@media(max-width:600px){.copper-marks img{width:33.333%;padding:0 2%}.copper-marks{margin:24px auto 36px;padding-top:24px}}
+@media(min-width:601px) and (max-width:920px){.copper-marks img{width:20%;padding:0 1.3%}}
