@@ -764,6 +764,11 @@
           "bytes": 75484
         },
         {
+          "url": "/brands/assets/portfolio-media/5019acdaa0bb-560.webp",
+          "width": 560,
+          "bytes": 66610
+        },
+        {
           "url": "/brands/assets/portfolio-media/5019acdaa0bb-800.webp",
           "width": 800,
           "bytes": 194716
@@ -866,6 +871,325 @@
       "height": 560,
       "sourceSHA256": "639cf5e40cbaefc1a1a87e85c17d1ae29aa2bf2ca6207fd350674805fdba6f68",
       "originalBytes": 86772
+    },
+    "/visual-design/kavulungan/assets/60baf6bda4da-1440.webp": {
+      "width": 1440,
+      "height": 960,
+      "sourceSHA256": "60baf6bda4da8947b67f19d3c38d0fd8a179e9cc12d8fb146cf5285cc40de863",
+      "originalBytes": 373127,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/60baf6bda4da-180.webp",
+          "width": 180,
+          "bytes": 5314
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/60baf6bda4da-440.webp",
+          "width": 440,
+          "bytes": 16856
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/60baf6bda4da-880.webp",
+          "width": 880,
+          "bytes": 60032
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/60baf6bda4da-1440.webp",
+          "width": 1440,
+          "bytes": 233714
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/b07532742ce7-1440.webp": {
+      "width": 1440,
+      "height": 960,
+      "sourceSHA256": "b07532742ce7ae726d76f5bd33ffe7933d3055324210f9d33ac31152d05ce241",
+      "originalBytes": 129293,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/b07532742ce7-480.webp",
+          "width": 480,
+          "bytes": 8952
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/b07532742ce7-880.webp",
+          "width": 880,
+          "bytes": 22346
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/b07532742ce7-1440.webp",
+          "width": 1440,
+          "bytes": 65416
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/ac03a5aad173-1440.webp": {
+      "width": 1440,
+      "height": 960,
+      "sourceSHA256": "ac03a5aad17334147a1d735e5604b42ab08a15e6d9b0ddde2fe2793899f09bbe",
+      "originalBytes": 131192,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/ac03a5aad173-480.webp",
+          "width": 480,
+          "bytes": 8872
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/ac03a5aad173-880.webp",
+          "width": 880,
+          "bytes": 22346
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/ac03a5aad173-1440.webp",
+          "width": 1440,
+          "bytes": 67042
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/503da31b2aa5-1440.webp": {
+      "width": 1440,
+      "height": 960,
+      "sourceSHA256": "503da31b2aa5e6a1b40c5d80d669fbbe90009f29131da0f8a1f1a2e1119cd164",
+      "originalBytes": 121097,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/503da31b2aa5-480.webp",
+          "width": 480,
+          "bytes": 7416
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/503da31b2aa5-880.webp",
+          "width": 880,
+          "bytes": 20102
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/503da31b2aa5-1440.webp",
+          "width": 1440,
+          "bytes": 65142
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/9ae8abebe71f-1440.webp": {
+      "width": 1440,
+      "height": 960,
+      "sourceSHA256": "9ae8abebe71fafd2355db6ba2b78737ac3319faffadc3ed3c00824182934f983",
+      "originalBytes": 261870,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/9ae8abebe71f-180.webp",
+          "width": 180,
+          "bytes": 4012
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/9ae8abebe71f-440.webp",
+          "width": 440,
+          "bytes": 10646
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/9ae8abebe71f-880.webp",
+          "width": 880,
+          "bytes": 29532
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/9ae8abebe71f-1440.webp",
+          "width": 1440,
+          "bytes": 132214
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/dff62de2f096-1440.webp": {
+      "width": 1440,
+      "height": 960,
+      "sourceSHA256": "dff62de2f0961a612b4487f62503e5242ae714d88568f6f1bf37069c144d63ba",
+      "originalBytes": 161886,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/dff62de2f096-480.webp",
+          "width": 480,
+          "bytes": 9492
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/dff62de2f096-880.webp",
+          "width": 880,
+          "bytes": 24854
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/dff62de2f096-1440.webp",
+          "width": 1440,
+          "bytes": 85960
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/faa5aae26538-1440.webp": {
+      "width": 1440,
+      "height": 960,
+      "sourceSHA256": "faa5aae2653885746004867d79356094027a8caf30e88e9d1976adf2234ccb37",
+      "originalBytes": 189515,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/faa5aae26538-480.webp",
+          "width": 480,
+          "bytes": 8932
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/faa5aae26538-880.webp",
+          "width": 880,
+          "bytes": 24254
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/faa5aae26538-1440.webp",
+          "width": 1440,
+          "bytes": 93030
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/a88d8d69be5f-1120.webp": {
+      "width": 1120,
+      "height": 1400,
+      "sourceSHA256": "a88d8d69be5f2d71dfc785ac35dcc96e758f8d8737c33004c4e52208fdee925d",
+      "originalBytes": 287235,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/a88d8d69be5f-100.webp",
+          "width": 100,
+          "bytes": 2382
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/a88d8d69be5f-240.webp",
+          "width": 240,
+          "bytes": 7112
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/a88d8d69be5f-480.webp",
+          "width": 480,
+          "bytes": 20790
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/a88d8d69be5f-1120.webp",
+          "width": 1120,
+          "bytes": 171216
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/13457e88c9bc-1120.webp": {
+      "width": 1120,
+      "height": 1400,
+      "sourceSHA256": "13457e88c9bcce7a731f5f4e91f5f2d7fee5b5fa2c47c08d6c7b29ec2218e001",
+      "originalBytes": 272920,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/13457e88c9bc-480.webp",
+          "width": 480,
+          "bytes": 20762
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/13457e88c9bc-880.webp",
+          "width": 880,
+          "bytes": 62076
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/13457e88c9bc-1120.webp",
+          "width": 1120,
+          "bytes": 158312
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/04309a5a6de8-1120.webp": {
+      "width": 1120,
+      "height": 1400,
+      "sourceSHA256": "04309a5a6de8d53ff7d02ea51aebd3a62a424e12349af36d1351eda36847ebcc",
+      "originalBytes": 225149,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/04309a5a6de8-480.webp",
+          "width": 480,
+          "bytes": 15868
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/04309a5a6de8-880.webp",
+          "width": 880,
+          "bytes": 46214
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/04309a5a6de8-1120.webp",
+          "width": 1120,
+          "bytes": 122818
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/7943afe717b5-1120.webp": {
+      "width": 1120,
+      "height": 1400,
+      "sourceSHA256": "7943afe717b55e4fc6d46f0021dcfa1bb8bb467141018774c41525bfc73fefe9",
+      "originalBytes": 220987,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/7943afe717b5-480.webp",
+          "width": 480,
+          "bytes": 17256
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/7943afe717b5-880.webp",
+          "width": 880,
+          "bytes": 44810
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/7943afe717b5-1120.webp",
+          "width": 1120,
+          "bytes": 114924
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/783ce5c18491-1120.webp": {
+      "width": 1120,
+      "height": 1400,
+      "sourceSHA256": "783ce5c184914434ce57e844100823f3c1e673e01b7d5fe8b712b8a96c536713",
+      "originalBytes": 297820,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/783ce5c18491-100.webp",
+          "width": 100,
+          "bytes": 2430
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/783ce5c18491-240.webp",
+          "width": 240,
+          "bytes": 6838
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/783ce5c18491-480.webp",
+          "width": 480,
+          "bytes": 18220
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/783ce5c18491-1120.webp",
+          "width": 1120,
+          "bytes": 176430
+        }
+      ]
+    },
+    "/visual-design/kavulungan/assets/95f92da98147-1120.webp": {
+      "width": 1120,
+      "height": 1400,
+      "sourceSHA256": "95f92da9814770440aecb38c1a1071e0b072caccd290e527b95f3cc4d64e9c8c",
+      "originalBytes": 239498,
+      "variants": [
+        {
+          "url": "/visual-design/kavulungan/assets/95f92da98147-480.webp",
+          "width": 480,
+          "bytes": 13666
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/95f92da98147-880.webp",
+          "width": 880,
+          "bytes": 35182
+        },
+        {
+          "url": "/visual-design/kavulungan/assets/95f92da98147-1120.webp",
+          "width": 1120,
+          "bytes": 123370
+        }
+      ]
     }
   },
   "backgrounds": {

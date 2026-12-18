@@ -1,9 +1,13 @@
 {
   "categories": 17,
   "projectGoals": {
+    "culture-2025": [
+      4
+    ],
     "lifeline": [
       3
     ],
+    "kavulungan": [],
     "girl-scouts-2026": [
       4,
       5,
@@ -11,32 +15,29 @@
     ],
     "election-supervision-2026": [
       16
-    ],
-    "culture-2025": [
-      4
     ]
   },
   "overviewImageEstimates": [
     {
       "viewport": 390,
       "dpr": 2,
-      "imageBytes": 727974,
-      "originalImageBytes": 30796626,
-      "reductionPercent": 97.6
+      "imageBytes": 839534,
+      "originalImageBytes": 32103450,
+      "reductionPercent": 97.4
     },
     {
       "viewport": 1440,
       "dpr": 1,
-      "imageBytes": 1123614,
-      "originalImageBytes": 30796626,
-      "reductionPercent": 96.4
+      "imageBytes": 1377148,
+      "originalImageBytes": 32103450,
+      "reductionPercent": 95.7
     },
     {
       "viewport": 1440,
       "dpr": 2,
-      "imageBytes": 1872608,
-      "originalImageBytes": 30796626,
-      "reductionPercent": 93.9
+      "imageBytes": 1997398,
+      "originalImageBytes": 32103450,
+      "reductionPercent": 93.8
     }
   ],
   "note": "Static file-size estimates; no browser loading-time measurement."

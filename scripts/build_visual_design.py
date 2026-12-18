@@ -90,12 +90,16 @@ def optimize_html(html, relative, delivery):
                 total, gaps = 3.5345788259462454, 3
             elif 'lifeline-project' in article:
                 total, gaps = 4.41743540504507, 3
+            elif 'kavulungan-project' in article:
+                total, gaps = 4.6, 3
             elif 'scouts-project' in article:
                 total, gaps = 6.297436358904954, 3
             else:
                 total, gaps = 4.232518568179475, 5
             share = ratio / total * factor
             sizes = f'(min-width:1776px) {(1680-gaps*12)*share:.1f}px, (max-width:600px) calc((100vw - {40+gaps*8}px)*{share:.6f}), (max-width:900px) calc((100vw - {64+gaps*12}px)*{share:.6f}), calc((100vw - {96+gaps*12}px)*{share:.6f})'
+        elif relative == 'visual-design/kavulungan/index.html':
+            sizes = '(max-width:650px) 100vw, min(47vw,720px)' if entry['height'] > entry['width'] else '(max-width:650px) 100vw, min(94vw,1440px)'
         elif original.endswith(('election-2026-poster.png', 'election-2026-entrance.png')):
             sizes = '(max-width:600px) 120px, 160px'
         elif original.endswith('election-2026-seating.png'):

@@ -48,3 +48,5 @@ html{scrollbar-gutter:stable}
 .portrait-3{filter:url(#portrait-3)}
 .portrait-1 img,.portrait-3 img{right:0}
 .portrait-2 img,.portrait-3 img{bottom:0}
+
+.kavulungan-project{--row-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,1.5fr)}.kv-0,.kv-4{--image-ratio:3/2}.kv-7,.kv-11{--image-ratio:4/5}
