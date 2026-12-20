@@ -1510,6 +1510,29 @@
           "bytes": 61488
         }
       ]
+    },
+    "/visual-design/miuzi/assets/cards-960.webp": {
+      "width": 960,
+      "height": 640,
+      "originalBytes": 209945,
+      "sourceSHA256": "4d53e6011be8e431706508df844cefeb7ea9b56f0a7bca9d3e76486704b6b8e4",
+      "variants": [
+        {
+          "url": "/visual-design/miuzi/assets/cards-240.webp",
+          "width": 240,
+          "bytes": 6854
+        },
+        {
+          "url": "/visual-design/miuzi/assets/cards-480.webp",
+          "width": 480,
+          "bytes": 18576
+        },
+        {
+          "url": "/visual-design/miuzi/assets/cards-960.webp",
+          "width": 960,
+          "bytes": 47338
+        }
+      ]
     }
   },
   "backgrounds": {
