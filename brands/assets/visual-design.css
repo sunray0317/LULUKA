@@ -50,3 +50,8 @@ html{scrollbar-gutter:stable}
 .portrait-2 img,.portrait-3 img{bottom:0}
 
 .kavulungan-project{--row-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,1.5fr)}.kv-0,.kv-4{--image-ratio:3/2}.kv-7,.kv-11{--image-ratio:4/5}
+
+.miuzi-project{--row-columns:repeat(2,minmax(0,.8fr)) repeat(2,minmax(0,1.5fr))}
+.miuzi-project .artwork-button{--image-ratio:3/2}
+.miuzi-project .artwork-button:nth-child(-n+2){--image-ratio:4/5}
+.miuzi-project picture{display:block}

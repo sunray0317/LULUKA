@@ -57,5 +57,16 @@
       16
     ],
     "cover": "/brands/assets/election-2026-credential.png"
+  },
+  {
+    "id": "miuzi",
+    "title": "MiuZi ON BEAT",
+    "organization": "MiuZi",
+    "url": "/visual-design/miuzi/",
+    "goals": [
+      5,
+      8
+    ],
+    "cover": "/visual-design/miuzi/assets/key-640.webp"
   }
 ]

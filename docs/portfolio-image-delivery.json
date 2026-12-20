@@ -326,6 +326,11 @@
       "sourceSHA256": "9e5a44d51a697ccc03644009773179c94a0a9ce28ffb77a6dd8b2d5ef3a8728d",
       "variants": [
         {
+          "url": "/brands/assets/portfolio-media/9e5a44d51a69-200.webp",
+          "width": 200,
+          "bytes": 23610
+        },
+        {
           "url": "/brands/assets/portfolio-media/9e5a44d51a69-320.webp",
           "width": 320,
           "bytes": 41318
@@ -353,6 +358,11 @@
       "originalBytes": 2775997,
       "sourceSHA256": "c64e98b839049a43b05ac154ad3f72308c63547c6cf8fe637946a6765349f5e3",
       "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/c64e98b83904-200.webp",
+          "width": 200,
+          "bytes": 22382
+        },
         {
           "url": "/brands/assets/portfolio-media/c64e98b83904-320.webp",
           "width": 320,
@@ -387,6 +397,11 @@
           "bytes": 26906
         },
         {
+          "url": "/brands/assets/portfolio-media/645180370c00-448.webp",
+          "width": 448,
+          "bytes": 41046
+        },
+        {
           "url": "/brands/assets/portfolio-media/645180370c00-640.webp",
           "width": 640,
           "bytes": 62804
@@ -413,6 +428,11 @@
           "url": "/brands/assets/portfolio-media/e048d81c12fe-320.webp",
           "width": 320,
           "bytes": 21238
+        },
+        {
+          "url": "/brands/assets/portfolio-media/e048d81c12fe-448.webp",
+          "width": 448,
+          "bytes": 33060
         },
         {
           "url": "/brands/assets/portfolio-media/e048d81c12fe-640.webp",
@@ -642,6 +662,11 @@
           "url": "/brands/assets/portfolio-media/e958a836d97d-320.webp",
           "width": 320,
           "bytes": 33674
+        },
+        {
+          "url": "/brands/assets/portfolio-media/e958a836d97d-432.webp",
+          "width": 432,
+          "bytes": 55308
         },
         {
           "url": "/brands/assets/portfolio-media/e958a836d97d-640.webp",
@@ -1188,6 +1213,301 @@
           "url": "/visual-design/kavulungan/assets/95f92da98147-1120.webp",
           "width": 1120,
           "bytes": 123370
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/key-640.webp": {
+      "width": 640,
+      "height": 800,
+      "originalBytes": 11056,
+      "sourceSHA256": "65ad72c1e7a24473675282f56df2a4b1c1b29c325b514931237710ba460cb3f2",
+      "variants": [
+        {
+          "width": 160,
+          "url": "/visual-design/miuzi/assets/key-160.webp",
+          "bytes": 2570
+        },
+        {
+          "width": 360,
+          "url": "/visual-design/miuzi/assets/key-360.webp",
+          "bytes": 6156
+        },
+        {
+          "width": 640,
+          "url": "/visual-design/miuzi/assets/key-640.webp",
+          "bytes": 11056
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/poses-960.webp": {
+      "width": 960,
+      "height": 640,
+      "originalBytes": 60158,
+      "sourceSHA256": "a6d33fdec88a5e11e651e837443babc1afd7b3789c41ef5fd94ad70fd321d333",
+      "variants": [
+        {
+          "width": 240,
+          "url": "/visual-design/miuzi/assets/poses-240.webp",
+          "bytes": 12292
+        },
+        {
+          "width": 480,
+          "url": "/visual-design/miuzi/assets/poses-480.webp",
+          "bytes": 27890
+        },
+        {
+          "width": 960,
+          "url": "/visual-design/miuzi/assets/poses-960.webp",
+          "bytes": 60158
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/wear-960.webp": {
+      "width": 960,
+      "height": 640,
+      "originalBytes": 75476,
+      "sourceSHA256": "2d7e8c8ed9468657532720b0b76aa6dd556247b7596826c0053bc761ec16bd05",
+      "variants": [
+        {
+          "width": 240,
+          "url": "/visual-design/miuzi/assets/wear-240.webp",
+          "bytes": 9294
+        },
+        {
+          "width": 480,
+          "url": "/visual-design/miuzi/assets/wear-480.webp",
+          "bytes": 25784
+        },
+        {
+          "width": 960,
+          "url": "/visual-design/miuzi/assets/wear-960.webp",
+          "bytes": 75476
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-01-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 58298,
+      "sourceSHA256": "a1c35a8ffdc898de05898075f0f758831843ad3b4158b5d2550b3c647920080a",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-01-800.webp",
+          "bytes": 25218
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-01-1600.webp",
+          "bytes": 58298
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-02-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 48580,
+      "sourceSHA256": "e88dabe65044777832bc18c8065875d3080a0b52e3aa1d2ab89e7dc98430114a",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-02-800.webp",
+          "bytes": 20718
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-02-1600.webp",
+          "bytes": 48580
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-03-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 79436,
+      "sourceSHA256": "60be7f2fe54e9a7e9868f8b4f559a87d0d75d28aa3e5c71b7ff97e65a3f675fa",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-03-800.webp",
+          "bytes": 32852
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-03-1600.webp",
+          "bytes": 79436
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-04-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 42752,
+      "sourceSHA256": "f215e480bfd54713b62335f32234883d2f4811bd2d9229bc8b424c1d77060218",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-04-800.webp",
+          "bytes": 19904
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-04-1600.webp",
+          "bytes": 42752
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-05-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 59040,
+      "sourceSHA256": "3b77880b784593e54dbe3372e9ab9a8c5bfffb834d8ddc97375bc4c6ee8ee6bd",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-05-800.webp",
+          "bytes": 26384
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-05-1600.webp",
+          "bytes": 59040
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-06-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 115350,
+      "sourceSHA256": "a5de4331ba438366fc7fa036e914753a38c2af99807fcb33722898c9b41aef73",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-06-800.webp",
+          "bytes": 46544
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-06-1600.webp",
+          "bytes": 115350
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-07-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 111672,
+      "sourceSHA256": "686314011ccfa4ed2eaf0051d34b7140b04f248f6f9dd288b50444d1334bb0f1",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-07-800.webp",
+          "bytes": 48606
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-07-1600.webp",
+          "bytes": 111672
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-08-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 116332,
+      "sourceSHA256": "d1cceeb0ebb00f967ab88dbe419f4b8c98136f96926d2efa9139b1074149a478",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-08-800.webp",
+          "bytes": 41316
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-08-1600.webp",
+          "bytes": 116332
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-09-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 130512,
+      "sourceSHA256": "f4de10ae5e1440c013ea609fc181a2662471a37516d2b476d3d4213bc4b5e858",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-09-800.webp",
+          "bytes": 42770
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-09-1600.webp",
+          "bytes": 130512
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/board-10-1600.webp": {
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 78208,
+      "sourceSHA256": "6d849c094753a0f6a8b0b5449bf19b840a4f3d8fd3ac25e8b0941223db10592f",
+      "variants": [
+        {
+          "width": 800,
+          "url": "/visual-design/miuzi/assets/board-10-800.webp",
+          "bytes": 36012
+        },
+        {
+          "width": 1600,
+          "url": "/visual-design/miuzi/assets/board-10-1600.webp",
+          "bytes": 78208
+        }
+      ]
+    },
+    "/visual-design/miuzi/assets/motion-384.webp": {
+      "width": 384,
+      "height": 480,
+      "originalBytes": 116638,
+      "sourceSHA256": "bfa3d3d06556fa36b543e0e2fb1bac5a263e110b58f24ceedbce15a0ed23c41b",
+      "variants": [
+        {
+          "width": 160,
+          "url": "/visual-design/miuzi/assets/motion-160.webp",
+          "bytes": 46692
+        },
+        {
+          "width": 320,
+          "url": "/visual-design/miuzi/assets/motion-320.webp",
+          "bytes": 97118
+        },
+        {
+          "url": "/visual-design/miuzi/assets/motion-384.webp",
+          "width": 384,
+          "bytes": 116638
+        }
+      ]
+    },
+    "/brands/assets/portfolio-media/b47664959000-q0-836.webp": {
+      "width": 836,
+      "height": 470,
+      "sourceSHA256": "65ac25e24056909224b77d9e147a99016246f9d8cdda187c9ae4bef770f094d2",
+      "originalBytes": 61488,
+      "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/b47664959000-q0-320.webp",
+          "width": 320,
+          "bytes": 12430
+        },
+        {
+          "url": "/brands/assets/portfolio-media/b47664959000-q0-640.webp",
+          "width": 640,
+          "bytes": 39150
+        },
+        {
+          "url": "/brands/assets/portfolio-media/b47664959000-q0-836.webp",
+          "width": 836,
+          "bytes": 61488
         }
       ]
     }

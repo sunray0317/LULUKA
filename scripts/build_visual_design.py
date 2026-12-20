@@ -90,7 +90,7 @@ def optimize_html(html, relative, delivery):
                 total, gaps = 3.5345788259462454, 3
             elif 'lifeline-project' in article:
                 total, gaps = 4.41743540504507, 3
-            elif 'kavulungan-project' in article:
+            elif 'kavulungan-project' in article or 'miuzi-project' in article:
                 total, gaps = 4.6, 3
             elif 'scouts-project' in article:
                 total, gaps = 6.297436358904954, 3
@@ -98,6 +98,8 @@ def optimize_html(html, relative, delivery):
                 total, gaps = 4.232518568179475, 5
             share = ratio / total * factor
             sizes = f'(min-width:1776px) {(1680-gaps*12)*share:.1f}px, (max-width:600px) calc((100vw - {40+gaps*8}px)*{share:.6f}), (max-width:900px) calc((100vw - {64+gaps*12}px)*{share:.6f}), calc((100vw - {96+gaps*12}px)*{share:.6f})'
+        elif relative == 'visual-design/miuzi/index.html':
+            sizes = '(max-width: 680px) 100vw, min(96vw, 1440px)'
         elif relative == 'visual-design/kavulungan/index.html':
             sizes = '(max-width:650px) 100vw, min(47vw,720px)' if entry['height'] > entry['width'] else '(max-width:650px) 100vw, min(94vw,1440px)'
         elif original.endswith(('election-2026-poster.png', 'election-2026-entrance.png')):
@@ -151,6 +153,9 @@ def category(goal, matching):
     cards = ''.join(next(article for article in articles if f'href="{row["url"]}"' in article) for row in matching)
     results = f'<div class="sdg-project-rows">{cards}</div>' if matching else ''
     html = f'<!doctype html><html lang="zh-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SDG {number} {name}｜LULUKA 設計作品</title><meta name="description" content="{description}"><meta name="theme-color" content="#ffffff"><link rel="canonical" href="{canonical}"><meta property="og:type" content="website"><meta property="og:title" content="SDG {number} {name}｜LULUKA"><meta property="og:description" content="{description}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="https://luluka.org/brands/assets/sdg/sdg-{number:02}.png"><meta name="twitter:card" content="summary"><link rel="stylesheet" href="/brands/assets/visual-design.css?v={VERSION}"><link rel="stylesheet" href="/brands/assets/sdg-projects.css?v={VERSION}"><script type="application/ld+json">{schema}</script><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'sha256-{sha}\'; style-src \'self\'; img-src \'self\'; object-src \'none\'; base-uri \'none\'; form-action \'none\'"></head><body class="sdg-project-page" id="top"><main class="sdg-results"><header class="sdg-intro"><img class="sdg-lead-icon" src="/brands/assets/sdg/sdg-{number:02}.png" alt="SDG {number} {name}" width="160" height="160" loading="eager"><div><p class="sdg-number">SDG {number:02}</p><h1>{name}</h1><p>{goal["summary"]}</p></div></header>{results}<footer><a href="https://sdgs.un.org/goals/goal{number}" target="_blank" rel="noopener noreferrer">聯合國目標說明 ↗</a></footer></main></body></html>'
+    favicon = re.search(r'<link rel="icon"[^>]*>', overview)
+    if favicon:
+        html = html.replace('</head>', favicon[0] + '</head>')
     return header(html, 'goal', [number], current=number)
 
 

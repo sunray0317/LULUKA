@@ -24,29 +24,33 @@
     ],
     "election-supervision-2026": [
       16
+    ],
+    "miuzi": [
+      5,
+      8
     ]
   },
   "overviewImageEstimates": [
     {
       "viewport": 390,
       "dpr": 2,
-      "imageBytes": 839534,
-      "originalImageBytes": 32103450,
-      "reductionPercent": 97.4
+      "imageBytes": 839580,
+      "originalImageBytes": 30002759,
+      "reductionPercent": 97.2
     },
     {
       "viewport": 1440,
       "dpr": 1,
-      "imageBytes": 1377148,
-      "originalImageBytes": 32103450,
-      "reductionPercent": 95.7
+      "imageBytes": 1326354,
+      "originalImageBytes": 30002759,
+      "reductionPercent": 95.6
     },
     {
       "viewport": 1440,
       "dpr": 2,
-      "imageBytes": 1997398,
-      "originalImageBytes": 32103450,
-      "reductionPercent": 93.8
+      "imageBytes": 1968412,
+      "originalImageBytes": 30002759,
+      "reductionPercent": 93.4
     }
   ],
   "note": "Static file-size estimates; no browser loading-time measurement."

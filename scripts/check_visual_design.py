@@ -26,9 +26,9 @@ class Page(HTMLParser):
             self.card = 'project' in a.get('class', '').split()
             self.row = a.get('class', '')
         if tag == 'a' and self.card:
-            
-            if a['href'] not in self.projects:
-                self.projects.append(a['href'])
+            project_url = a['href'].split('#', 1)[0]
+            if project_url not in self.projects:
+                self.projects.append(project_url)
         if tag == 'img':
             self.images.append((a, self.row))
     def handle_endtag(self, tag):
@@ -62,6 +62,7 @@ def check(root=None):
         p = parse(site / project['url'].lstrip('/') / 'index.html')
         assert [int(goal['data-goal']) for goal in p.goals if goal['data-related'] == 'true'] == project['goals']
     overview = parse(site / 'visual-design/index.html')
+    assert overview.projects == [row['url'] for row in registry]
     for number in range(1, 18):
         p = parse(site / f'visual-design/sdgs/{number}/index.html')
         expected = [row['url'] for row in registry if number in row['goals']]
@@ -85,7 +86,7 @@ def check(root=None):
         gutter, gap = (20, 8) if viewport <= 600 else (32, 12) if viewport <= 900 else (48, 12)
         available = min(1680, viewport - gutter*2)
         ratios = {'culture-project':(3.5345788259462454,3),'lifeline-project':(4.41743540504507,3),'scouts-project':(6.297436358904954,3),'election-project':(4.232518568179475,5)}
-        ratios['kavulungan-project'] = (4.6, 3)
+        ratios['kavulungan-project'] = ratios['miuzi-project'] = (4.6, 3)
         requests = {}
         for image, row in delivered:
             source = image['data-original-src']
