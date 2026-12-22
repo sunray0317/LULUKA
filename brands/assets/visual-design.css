@@ -55,3 +55,8 @@ html{scrollbar-gutter:stable}
 .miuzi-project .artwork-button{--image-ratio:3/2}
 .miuzi-project .artwork-button:nth-child(-n+2){--image-ratio:4/5}
 .miuzi-project video{pointer-events:none}
+
+.muning-project{--row-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,4fr);scroll-margin-top:90px}
+.muning-project .artwork-button{--image-ratio:4/3}
+.muning-project .artwork-button:nth-child(2){--image-ratio:1}
+.muning-project img{image-rendering:pixelated}
