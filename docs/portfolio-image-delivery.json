@@ -884,18 +884,18 @@
         {
           "url": "/brands/assets/lifeline-motion-v5-320.webp",
           "width": 320,
-          "bytes": 77334
+          "bytes": 87828
         },
         {
           "url": "/brands/assets/lifeline-motion-v5.webp",
           "width": 448,
-          "bytes": 103524
+          "bytes": 124146
         }
       ],
       "width": 448,
       "height": 560,
-      "sourceSHA256": "ca53ab5f1fe4367bb70969a6ff3ad60258cd11ca0db445955170c6b6b95caa0d",
-      "originalBytes": 103524
+      "sourceSHA256": "d077b10d0d6818b231d58a92e2e831e1095e226faa24e98839d11f417ea87803",
+      "originalBytes": 124146
     },
     "/visual-design/kavulungan/assets/60baf6bda4da-1440.webp": {
       "width": 1440,

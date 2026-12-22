@@ -34,22 +34,22 @@
     {
       "viewport": 390,
       "dpr": 2,
-      "imageBytes": 804084,
-      "originalImageBytes": 30052660,
+      "imageBytes": 814578,
+      "originalImageBytes": 30073282,
       "reductionPercent": 97.3
     },
     {
       "viewport": 1440,
       "dpr": 1,
-      "imageBytes": 1244342,
-      "originalImageBytes": 30052660,
-      "reductionPercent": 95.9
+      "imageBytes": 1254836,
+      "originalImageBytes": 30073282,
+      "reductionPercent": 95.8
     },
     {
       "viewport": 1440,
       "dpr": 2,
-      "imageBytes": 1879382,
-      "originalImageBytes": 30052660,
+      "imageBytes": 1900004,
+      "originalImageBytes": 30073282,
       "reductionPercent": 93.7
     }
   ],
