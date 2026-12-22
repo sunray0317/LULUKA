@@ -842,17 +842,17 @@
         {
           "url": "/brands/assets/portfolio-media/5ec8f97c1e15-162.webp",
           "width": 162,
-          "bytes": 78112
+          "bytes": 81520
         },
         {
           "url": "/brands/assets/portfolio-media/5ec8f97c1e15-300.webp",
           "width": 300,
-          "bytes": 143504
+          "bytes": 148754
         },
         {
           "url": "/brands/assets/portfolio-media/5ec8f97c1e15-408.webp",
           "width": 408,
-          "bytes": 198006
+          "bytes": 204472
         }
       ]
     },
@@ -865,17 +865,17 @@
         {
           "url": "/brands/assets/portfolio-media/d3113744f650-162.webp",
           "width": 162,
-          "bytes": 124306
+          "bytes": 130306
         },
         {
           "url": "/brands/assets/portfolio-media/d3113744f650-300.webp",
           "width": 300,
-          "bytes": 259822
+          "bytes": 271766
         },
         {
           "url": "/brands/assets/portfolio-media/d3113744f650-408.webp",
           "width": 408,
-          "bytes": 379426
+          "bytes": 396636
         }
       ]
     },
@@ -884,18 +884,18 @@
         {
           "url": "/brands/assets/lifeline-motion-v5-320.webp",
           "width": 320,
-          "bytes": 70108
+          "bytes": 77334
         },
         {
           "url": "/brands/assets/lifeline-motion-v5.webp",
           "width": 448,
-          "bytes": 86772
+          "bytes": 103524
         }
       ],
       "width": 448,
       "height": 560,
-      "sourceSHA256": "639cf5e40cbaefc1a1a87e85c17d1ae29aa2bf2ca6207fd350674805fdba6f68",
-      "originalBytes": 86772
+      "sourceSHA256": "ca53ab5f1fe4367bb70969a6ff3ad60258cd11ca0db445955170c6b6b95caa0d",
+      "originalBytes": 103524
     },
     "/visual-design/kavulungan/assets/60baf6bda4da-1440.webp": {
       "width": 1440,
@@ -1342,18 +1342,18 @@
     "/visual-design/miuzi/assets/board-04-1600.webp": {
       "width": 1600,
       "height": 1000,
-      "originalBytes": 42752,
-      "sourceSHA256": "f215e480bfd54713b62335f32234883d2f4811bd2d9229bc8b424c1d77060218",
+      "originalBytes": 69600,
+      "sourceSHA256": "b7807df66cdc728cb7499102ee55c2b7052b93b66af64ea1a6699cbe38e45619",
       "variants": [
         {
           "width": 800,
           "url": "/visual-design/miuzi/assets/board-04-800.webp",
-          "bytes": 19904
+          "bytes": 34464
         },
         {
           "width": 1600,
           "url": "/visual-design/miuzi/assets/board-04-1600.webp",
-          "bytes": 42752
+          "bytes": 69600
         }
       ]
     },

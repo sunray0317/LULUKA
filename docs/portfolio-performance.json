@@ -34,23 +34,23 @@
     {
       "viewport": 390,
       "dpr": 2,
-      "imageBytes": 787450,
-      "originalImageBytes": 30035908,
-      "reductionPercent": 97.4
+      "imageBytes": 804084,
+      "originalImageBytes": 30052660,
+      "reductionPercent": 97.3
     },
     {
       "viewport": 1440,
       "dpr": 1,
-      "imageBytes": 1219922,
-      "originalImageBytes": 30035908,
+      "imageBytes": 1244342,
+      "originalImageBytes": 30052660,
       "reductionPercent": 95.9
     },
     {
       "viewport": 1440,
       "dpr": 2,
-      "imageBytes": 1838954,
-      "originalImageBytes": 30035908,
-      "reductionPercent": 93.9
+      "imageBytes": 1879382,
+      "originalImageBytes": 30052660,
+      "reductionPercent": 93.7
     }
   ],
   "note": "Static file-size estimates; no browser loading-time measurement."
