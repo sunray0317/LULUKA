@@ -77,12 +77,12 @@ def check():
         assert parser.meta.get('description') and parser.canonical, str(path)
     home = (SITE / 'index.html').read_text(encoding='utf-8')
     assert len(re.findall(r'<section\b', home)) == 1, 'Homepage must keep only the bronze card row'
-    assert len(re.findall(r'class="brand-card ', home)) == 5, 'Homepage must contain five original theme cards'
+    assert len(re.findall(r'class="brand-card ', home)) == 2, 'Homepage must contain two theme cards'
     assert 'id="brands-glass"' in home and 'id="brands-pixel"' not in home and 'id="brands"' not in home
     assert 'ukiyo-' not in home and 'pixel-' not in home, 'Removed rows must not remain preloaded'
     idle = [image for image in pages[SITE / 'index.html'].images if image.get('class') == 'art-idle']
     feedback = [image for image in pages[SITE / 'index.html'].images if image.get('class') == 'art-active']
-    assert len(idle) == len(feedback) == 5
+    assert len(idle) == len(feedback) == 2
     assert all(image.get('src', '').endswith('.webp') and image.get('srcset') and image.get('loading') == 'eager' for image in idle), 'Card faces must display without JavaScript'
     assert all(not image.get('src') and image.get('data-src', '').endswith('.webp') for image in feedback), 'Feedback must remain on demand'
     assert 'bronze-mural-' not in home, 'Homepage must not request full-size source PNGs'
@@ -104,7 +104,7 @@ def check():
             assert target.is_file(), f'{path.name}: missing {link}'
             if url.fragment and target in pages:
                 assert url.fragment in pages[target].ids, f'Broken anchor: {link}'
-    for slug in ['visual-design', 'brand-incubation', 'advertising-publishing', 'resident-dining', 'fashion-lifestyle']:
+    for slug in ['visual-design', 'brand-incubation']:
         p = pages[SITE / slug / 'index.html']
         canonical = f'https://luluka.org/{slug}/'
         assert p.canonical == canonical == p.meta['og:url']
