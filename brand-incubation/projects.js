@@ -14,7 +14,7 @@ const list=[
 const links=["/visual-design/kavulungan/","/visual-design/miuzi/","/visual-design/lifeline/","/visual-design/culture-2025/","/visual-design/girl-scouts-2026/","/visual-design/muning/","/visual-design/election-supervision-2026/"]
 const archiveTitle='Issac Project X Beyond Project'
 const archiveSummary='從約六十萬筆臺灣影像與攝影文物出發，記錄簡永彬辨認人物、年代與場景的方法，逐件查證、建檔，讓老照片成為研究、教學與創作的起點。'
-const archiveURL='https://archive.ncafroc.org.tw/curation/curator?id=bd9eba067e05aecb017e05af00000015'
+const archiveURL='/brand-incubation/issac-beyond/'
 const items=[0,1,2,3,7,4,5,6]
 links.push(archiveURL)
 list.push([archiveTitle,'Photography archive','文化資產',archiveSummary,[]])
@@ -31,12 +31,12 @@ const spec=[
 const titles=['原山物語','MiuZi','新北市生命線','文化小學堂','女子童軍','沐寧相聲','選舉監察研習']
 titles.push('Issac X Beyond')
 spec.push(['#193832','#bc945a','#ffd797',117,177,'YONGBIN','影像典藏'])
-A[177]='/brand-incubation/portfolio/yongbin.gif'
+A[177]='/brand-incubation/portfolio/yongbin-v12.gif'
 function archiveArt(){
  return `<div class="negative"><div class="exposure">
  <div class="film-id">TAIWAN　/　PHOTO ARCHIVE <span>◉　35 MM</span></div>
  <div class="film-caption">臺灣影像記憶</div>
- <div class="duo"><img src="/brand-incubation/portfolio/yufan.gif" alt="宇凡比讚"><img src="${A[177]}" alt="簡永彬交談後張開雙手"></div>
+ <div class="duo"><img src="/brand-incubation/portfolio/yufan.gif" alt="宇凡比讚"><img src="${A[177]}" alt="簡永彬微笑說話"></div>
  <div class="film-foot">YONGBIN DATA <span>▶　05</span></div>
  </div></div>`
 }
@@ -299,7 +299,7 @@ if(i===7){
  <p>${archiveSummary}</p>
  <div class="archive-record"><strong>簡永彬與夏門的典藏足跡</strong>
  <p>2013 年，簡永彬團隊的前輩攝影家影像資料庫計畫獲國藝會補助。他也推動張才底片數位化與專書出版，並策劃鄧南光、張才與李鳴鵰聯展。</p>
- <a href="${archiveURL}" target="_blank" rel="noopener">國藝會補助成果檔案庫　↗</a></div></div></div>`
+ <a href="${archiveURL}" >閱讀計畫　→</a></div></div></div>`
 }else s.innerHTML='<div class="visual v'+i+'" aria-hidden="true"><div class="layer">'+art(i)+'</div></div><div class="copy"><div><div class="type"><b>0'+(items.indexOf(i)+1)+'</b>'+en+'</div><h1 class="'+(name.length>=6?'long':'')+'">'+(i===6?'選舉監察<span class="break"></span>實務研習會':name)+'</h1><div class="role">'+r+'　·　'+kind+'</div><p>'+d+'</p><a class="open" href="'+links[i]+'">查看作品<span>↗</span></a></div></div>'
 $('.switch span').textContent='0'+(items.indexOf(i)+1)+' / 0'+items.length
 document.querySelectorAll('.pick').forEach((b,j)=>{b.setAttribute('aria-pressed',items[j]===i);if(scroll&&items[j]===i){let box=$('.roster');box.scrollLeft=b.offsetLeft-box.offsetLeft-(box.clientWidth-b.clientWidth)/2}})}
