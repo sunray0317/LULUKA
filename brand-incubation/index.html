@@ -242,6 +242,36 @@ header{height:auto;background:#080807 url(/brands/assets/portfolio-media/180602a
 .local-marks small{position:absolute;top:96%;left:0;width:100%;font-size:clamp(9px,.8vw,12px);color:#d6c6aa}
 @media(max-width:1050px){.marks{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:700px){.marks{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 3vw}.local-marks>div:last-child{grid-column:2}}
+
+.roster .pick[data-choose="7"]{background:radial-gradient(ellipse at center,#cbad71,#22403a)}
+.roster .pick[data-choose="7"] img{object-fit:contain;image-rendering:pixelated}
+.roster .pick[data-choose="7"] span{font-size:clamp(10px,.91vw,15px);white-space:nowrap}
+.visual.v7 .layer{background:radial-gradient(ellipse at 56% 40%,#597365,#18362f 72%);display:grid;place-items:center}
+.negative{width:min(76cqw,111cqh);margin-left:10%;padding:5.5% 2%;background:#141a18;color:#ffe3a5;position:relative;transform:rotate(-4deg);box-shadow:0 25px 45px #071e1b80}
+.negative:before,.negative:after{content:'';position:absolute;left:2%;right:2%;height:4%;top:3%;background:repeating-linear-gradient(90deg,#ccbb91 0 2.5%,transparent 2.5% 5%)}
+.negative:after{top:auto;bottom:3%}
+.exposure{position:relative;aspect-ratio:1.63;background:radial-gradient(ellipse at 50% 80%,#fff4ce,#dfbb7c 78%);color:#433726;overflow:hidden}
+.exposure:before{content:'';position:absolute;inset:12% 6%;border:1px solid #50412b55;background:linear-gradient(0deg,#aa7d4525 1px,transparent 1px),linear-gradient(90deg,#aa7d4525 1px,transparent 1px);background-size:4cqw 4cqw}
+.film-id,.film-foot{position:absolute;inset:4% 6% auto;display:flex;justify-content:space-between;font:bold min(1.45cqw,2cqh) monospace;letter-spacing:.1em}
+.film-foot{top:auto;bottom:4%}
+.film-caption{position:absolute;top:17%;width:100%;text-align:center;font:700 min(4.7cqw,6.8cqh)/1.2 serif;letter-spacing:.2em}
+.duo{position:absolute;inset:32% 9% 12%;display:flex;justify-content:center;gap:2%}
+.v7 .duo img{position:static;height:100%;width:auto;image-rendering:pixelated;transform:rotate(4deg)}
+.archive-project .copy{width:35%}.archive-project .copy p{line-height:1.65}
+.archive-project .copy h1{font:normal clamp(34px,min(4.25vw,7vh),82px)/1.02 Georgia,serif;letter-spacing:-.035em;margin:16px 0}
+.archive-project h1 span{font-size:.66em;color:#987037}
+.archive-project .copy p{font-size:clamp(14px,1.04vw,18px);line-height:1.75;margin:8px 0 14px;width:100%;max-width:32em;letter-spacing:.02em}
+.archive-record{max-width:31em;border-top:1px solid #bfae8b;padding-top:13px}
+.archive-record a{font-size:14px;text-decoration:underline;text-underline-offset:5px;color:#61502f}
+@media(max-width:850px){
+#scene.archive-project{height:auto;display:flex;flex-direction:column}
+.archive-project .visual.v7{position:relative;inset:auto;width:100%;height:clamp(216px,68vw,340px);clip-path:none}
+.negative{width:min(87cqw,117cqh);margin:0;padding:4cqh 1.5cqh}
+.archive-project .copy{position:relative;inset:auto;width:90%;padding:20px 0 26px;margin:auto;transform:none}
+.archive-project .copy h1{font-size:clamp(30px,8vw,44px);margin:12px 0}
+.archive-project .copy p{font-size:14px;max-width:none}
+.archive-record{font-size:14px}
+}
 </style><svg width="0" height="0" style="position:absolute"><filter id="isolated" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 2 0 0 -1"/></filter></svg><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="studio" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0" result="bw"/><feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 3.7 -3.7 0 0 -.38" result="pink"/><feComposite in="pink" in2="bw" operator="over"/></filter></svg>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <filter id="porcelain" color-interpolation-filters="sRGB">
@@ -263,5 +293,5 @@ header{height:auto;background:#080807 url(/brands/assets/portfolio-media/180602a
 <header><a class="logo" href="/" aria-label="LULUKA 首頁"><img src="/brands/assets/portfolio-media/8b1e9a15868a-1400.webp" alt="LULUKA" width="1400" height="229" fetchpriority="high" decoding="async" srcset="/brands/assets/portfolio-media/8b1e9a15868a-1400.webp 1400w" sizes="(max-width:600px) calc(100vw - 40px), (min-width:1216px) 686px, 60vw" data-original-src="/brands/assets/luluka-classic-wordmark-20261017.png" loading="eager"></a></header><main id="work"><section id="scene" aria-live="polite"></section><div class="deck"><div class="tools"><strong>SELECT PROJECT</strong><div class="switch"><button aria-label="上一件" data-step="-1">←</button><span></span><button aria-label="下一件" data-step="1">→</button></div></div><section class="roster"></section></div></main>
 <section id="partners"><div class="wrap"><div class="line"><h1>Selected <i>Partners</i></h1><small>品牌與機構合作</small></div><div class="marks"></div><h2 class="local-title">地方與生活品牌</h2><div class="marks local-marks"></div><details><summary>完整合作名錄</summary></details><footer>© LULUKA<a href="#work">回作品索引 ↑</a></footer></div></section>
 
-<script src="/brand-incubation/projects.js?v=partners31" defer></script></html>
+<script src="/brand-incubation/projects.js?v=archive05" defer></script></html>
 
