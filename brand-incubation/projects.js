@@ -289,22 +289,62 @@ scouts,theatreNew,
 ()=>'<div class="press">'+pic(27,'banner')+pic(32,'plan')+pic(28,'banner2')+pic(30,'badge')+'</div>',
 ()=>'',()=>''][i]()}
 
-function choose(i,scroll=true){id=i;let [deep,clr,hl,bg,thumb,word,kind]=spec[i],s=$('#scene'),[name,en,r,d]=list[i]
+function choose(i,shift=0){id=i;let [deep,clr,hl,bg,thumb,word,kind]=spec[i],s=$('#scene'),[name,en,r,d]=list[i]
 s.style.cssText='--deep:'+deep+';--clr:'+clr+';--bg:url('+A[bg]+')'
 s.classList.toggle('archive-project',i===7)
 if(i===7){
  s.innerHTML=`<div class="visual v7"><div class="layer">${archiveArt()}</div></div>
  <div class="copy"><div><div class="type"><b>05</b>Photography archive</div>
- <h1>Issac Project <span>X</span> <br>Beyond Project</h1>
+ <h1>Issac Project <span>X</span> Beyond Project</h1>
  <p>${archiveSummary}</p>
  <div class="archive-record"><strong>簡永彬與夏門的典藏足跡</strong>
  <p>2013 年，簡永彬團隊的前輩攝影家影像資料庫計畫獲國藝會補助。他也推動張才底片數位化與專書出版，並策劃鄧南光、張才與李鳴鵰聯展。</p>
  <a href="${archiveURL}" >閱讀計畫　→</a></div></div></div>`
 }else s.innerHTML='<div class="visual v'+i+'" aria-hidden="true"><div class="layer">'+art(i)+'</div></div><div class="copy"><div><div class="type"><b>0'+(items.indexOf(i)+1)+'</b>'+en+'</div><h1 class="'+(name.length>=6?'long':'')+'">'+(i===6?'選舉監察<span class="break"></span>實務研習會':name)+'</h1><div class="role">'+r+'　·　'+kind+'</div><p>'+d+'</p><a class="open" href="'+links[i]+'">查看作品<span>↗</span></a></div></div>'
 $('.switch span').textContent='0'+(items.indexOf(i)+1)+' / 0'+items.length
-document.querySelectorAll('.pick').forEach((b,j)=>{b.setAttribute('aria-pressed',items[j]===i);if(scroll&&items[j]===i){let box=$('.roster');box.scrollLeft=b.offsetLeft-box.offsetLeft-(box.clientWidth-b.clientWidth)/2}})}
-function step(k){choose(items[(items.indexOf(id)+k+items.length)%items.length])}
-$('.roster').innerHTML=items.map(i=>'<button style="--hl:'+spec[i][2]+'" class="pick" data-choose="'+i+'">'+pic(i<7&&A[170+i]?170+i:spec[i][4],'')+'<em>0'+(items.indexOf(i)+1)+'</em><span>'+titles[i]+'</span></button>').join('');choose(location.hash==='#issac-beyond'?7:0);if(id===7)requestAnimationFrame(()=>choose(7))
+renderPicks(i,shift)}
+function step(k){choose(items[(items.indexOf(id)+k+items.length)%items.length],k)}
+const roster=$('.roster')
+const picks=items.map((i,j)=>{
+ const button=document.createElement('button')
+ button.className='pick'
+ button.dataset.choose=i
+ button.style.setProperty('--hl',spec[i][2])
+ button.setAttribute('aria-label',list[i][0])
+ button.innerHTML=pic(i<7&&A[170+i]?170+i:spec[i][4],'')+'<em>0'+(j+1)+'</em><span>'+titles[i]+'</span>'
+ return button
+})
+let start=0
+function renderPicks(i,shift){
+ const index=items.indexOf(i),n=items.length
+ const focus=roster.contains(document.activeElement)
+ const old=new Map([...roster.children].map(el=>[el,el.getBoundingClientRect().left]))
+ const pos=(index-start+n)%n
+ if(shift) start=(start+shift+n)%n
+ else if(pos===n-1) start=(start+n-1)%n
+ else if(pos>=5) start=(index-4+n)%n
+ 
+ const visible=Array.from({length:6},(_,j)=>picks[(start+j)%n])
+ roster.replaceChildren(...visible)
+ for(const el of visible){
+   el.setAttribute('aria-pressed',String(el===picks[index]))
+   if(old.size&&matchMedia('(min-width:701px) and (prefers-reduced-motion:no-preference)').matches){
+     const dx=old.get(el)-el.getBoundingClientRect().left
+     if(dx)el.animate([{translate:dx+'px 0'},{translate:'0 0'}],{duration:220,easing:'ease-out'})
+     else if(!old.has(el))el.animate([{opacity:0},{opacity:1}],{duration:220})
+   }
+ }
+ if(focus)picks[index].focus({preventScroll:true})
+}
+choose(location.hash==='#issac-beyond'?7:0)
+let origin
+roster.addEventListener('touchstart',e=>{origin=e.touches[0]},{passive:true})
+roster.addEventListener('touchend',e=>{
+ if(!origin)return
+ const dx=e.changedTouches[0].clientX-origin.clientX,dy=e.changedTouches[0].clientY-origin.clientY
+ if(Math.abs(dx)>35&&Math.abs(dx)>Math.abs(dy)){e.preventDefault();step(dx<0?1:-1)}
+ origin=null
+},{passive:false})
 let tx,ty,s=$('#scene')
 s.ontouchstart=e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY};s.ontouchend=e=>{let x=e.changedTouches[0].clientX-tx;if(Math.abs(x)>55&&Math.abs(x)>Math.abs(ty-e.changedTouches[0].clientY))step(x<0?1:-1)}
 document.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key))step(e.key==='ArrowRight'?1:-1)}
