@@ -1,5 +1,5 @@
 
-const A={"0":"/brand-incubation/portfolio/1408896388a15517.webp","1":"/brand-incubation/portfolio/55525f7b4cb4e518.webp","2":"/brand-incubation/portfolio/b11b9bbe4557f5fa.webp","3":"/brand-incubation/portfolio/095dac351a3a4ffe.webp","4":"/brand-incubation/portfolio/2b641292d6723cc9.webp","5":"/brand-incubation/portfolio/f459c03fe60797a5.webp","9":"/brand-incubation/portfolio/d077b10d0d6818b2.webp","19":"/brand-incubation/portfolio/2d7e8c8ed9468657.webp","24":"/brand-incubation/portfolio/f3d213c59f387dc8.webp","25":"/brand-incubation/portfolio/71612d6136d4763d.webp","26":"/brand-incubation/portfolio/d37c233319ac42a5.webp","27":"/brand-incubation/portfolio/0a0e24b06de62194.webp","28":"/brand-incubation/portfolio/43d98e8cac4af2d1.webp","29":"/brand-incubation/portfolio/1253fdf87269d6d1.webp","30":"/brand-incubation/portfolio/a2eccfc849d13e95.webp","31":"/brand-incubation/portfolio/6fe82ae938f1be0e.webp","32":"/brand-incubation/portfolio/d808c3b672e17dfb.webp","33":"/brand-incubation/portfolio/7045148c2467bfb8.webp","34":"/brand-incubation/portfolio/f523c8645c2cd69c.webp","36":"/brand-incubation/portfolio/7095650bf3890b89.webp","43":"/brand-incubation/portfolio/c4d064038ae47360.webp","44":"/brand-incubation/portfolio/f96f34b712624bec.webp","45":"/brand-incubation/portfolio/8ebde4f70d268bad.webp","50":"/brand-incubation/portfolio/3b77880b784593e5.webp","52":"/brand-incubation/portfolio/686314011ccfa4ed.webp","54":"/brand-incubation/portfolio/f4de10ae5e1440c0.webp","56":"/brand-incubation/portfolio/cfb6a95805a2aec7.webp","57":"/brand-incubation/portfolio/279e7e807ca129e2.webp","59":"/brand-incubation/portfolio/7144920616f8037f.webp","60":"/brand-incubation/portfolio/b5fd79bd98dc6be0.webp","61":"/brand-incubation/portfolio/8a462fb6b9c9c779.webp","62":"/brand-incubation/portfolio/69311255203fd463.webp","100":"/brand-incubation/portfolio/d8045004e31d37f8.mp4","110":"/brand-incubation/portfolio/cbcf269fe9b090d2.webp","111":"/brand-incubation/portfolio/cf3b6e80820bfefa.webp","112":"/brand-incubation/portfolio/87529aecd142e276.webp","113":"/brand-incubation/portfolio/6dcc44ca93341937.webp","114":"/brand-incubation/portfolio/b71660d2dbd5dd76.webp","115":"/brand-incubation/portfolio/50e2d6c02b4dfd69.webp","116":"/brand-incubation/portfolio/5cd991f40f9eb925.webp","117":"/brand-incubation/portfolio/91422ca84beec042.webp","118":"/brand-incubation/portfolio/65ad72c1e7a24473.webp","121":"/brand-incubation/portfolio/843554009fab4ae0.webp","122":"/brand-incubation/portfolio/089bc930522ff64a.webp","130":"/brand-incubation/portfolio/134c7c1fa8e454b9.jpg","131":"/brand-incubation/portfolio/d62b354fd8bfdb4d.png","132":"/brand-incubation/portfolio/810b78c3289c112d.png","140":"/brand-incubation/portfolio/60baf6bda4da8947.jpg","141":"/brand-incubation/portfolio/a88d8d69be5f2d71.jpg","142":"/brand-incubation/portfolio/783ce5c184914434.jpg","143":"/brand-incubation/portfolio/9ae8abebe71fafd2.jpg","144":"/brand-incubation/portfolio/3f6ec14688934884.png","145":"/brand-incubation/portfolio/3317a4f732d26a85.png","150":"/brand-incubation/portfolio/ebf31f5361568253.svg","151":"/brand-incubation/portfolio/ebc499c618ba54a6.svg","152":"/brand-incubation/portfolio/ffdce08eb2e64e7b.svg","153":"/brand-incubation/portfolio/e80d73446b6e36b9.svg","154":"/brand-incubation/portfolio/98c1994d831ba46f.png","155":"/brand-incubation/portfolio/54f528de3bf61929.png","170":"/brand-incubation/portfolio/10fa8aa533c0a5c8.jpg","171":"/brand-incubation/portfolio/dd5c5242cd7c4fd1.jpg","172":"/brand-incubation/portfolio/cbbb97ed529ff9f2.jpg","173":"/brand-incubation/portfolio/21fc56e8d8537693.jpg","174":"/brand-incubation/portfolio/3ce29d9d3f514dff.jpg","175":"/brand-incubation/portfolio/f664800bdd94ee14.jpg","176":"/brand-incubation/portfolio/eae86830b459f108.jpg"},P=[["臺北市政府","/brand-incubation/portfolio/5b33ec8425d4f2d3.webp"],["新北市政府","/brand-incubation/portfolio/bd9f975e42de4226.webp"],["臺中市政府","/brand-incubation/portfolio/fb719824aa1993b0.webp"],["嘉義市政府","/brand-incubation/portfolio/1c5945c26533aa71.webp"],["科技部","/brand-incubation/portfolio/bd7e7da23c1f2a40.webp"],["中央選舉委員會","/brand-incubation/portfolio/69052837fa03ea6c.webp"],["台灣電力股份有限公司","/brand-incubation/portfolio/1fefdf2b9b0f16f5.webp"],["台灣中油股份有限公司","/brand-incubation/portfolio/ff3eb71170a7ff24.webp"],["NVIDIA","/brand-incubation/portfolio/65b2ef5985b8b074.webp"],["聯發科技股份有限公司","/brand-incubation/portfolio/b4049097c020f6ca.webp"],["國泰金融控股股份有限公司","/brand-incubation/portfolio/a54fa4ddd6012465.webp"],["旺旺集團","/brand-incubation/portfolio/240439a583f6c4a1.webp"],["Toyota","/brand-incubation/portfolio/89c7b0c8281280d7.webp"],["Volvo","/brand-incubation/portfolio/3d59385e2689721b.webp"],["Nikon","/brand-incubation/portfolio/37d5ec8accd6511f.webp"],["KONAMI","/brand-incubation/portfolio/b7d3466cfce8d0a6.webp"],["JILLSTUART","/brand-incubation/portfolio/782a2e5fdba57e2f.webp"],["COACH","/brand-incubation/portfolio/83d2f02d164a32ad.webp"],["白蘭氏","/brand-incubation/portfolio/fc16b0c0f9edfaab.webp"],["國立臺灣大學出版中心","/brand-incubation/portfolio/4744501638f9e257.webp"],["臺灣電子學位論文聯盟","/brand-incubation/portfolio/d2b1b5207c650860.webp"],["中華民國圖書館學會","/brand-incubation/portfolio/4f70c90a76c0a7e1.webp"],["新台灣人文教基金會","/brand-incubation/portfolio/042d19d411bfbd78.webp"],["新北市生命線","/brand-incubation/portfolio/e1148eb4e249e378.webp"],["錄播客／十畝之間媒體有限公司","/brand-incubation/portfolio/37ff5d8751f6a74a.webp"],["ForYou早午餐","/brand-incubation/portfolio/7282cf710e4e4e28.webp"],["泰饗食","/brand-incubation/portfolio/51418326c968cbda.webp"],["旅城驛鎮","/brand-incubation/portfolio/8b939c5b7a25e6f6.webp"],["沐寧相聲","/brand-incubation/portfolio/8b2ff6d2fb6b8f64.webp"],["原山物語","/brand-incubation/portfolio/e790a56c4bae6270.webp"],["山里十六家","/brand-incubation/portfolio/fefa6d4b28d7e3cc.webp"]],$=x=>document.querySelector(x)
+const A={"0":"/brand-incubation/portfolio/1408896388a15517.webp","1":"/brand-incubation/portfolio/55525f7b4cb4e518.webp","2":"/brand-incubation/portfolio/b11b9bbe4557f5fa.webp","3":"/brand-incubation/portfolio/095dac351a3a4ffe.webp","4":"/brand-incubation/portfolio/2b641292d6723cc9.webp","5":"/brand-incubation/portfolio/f459c03fe60797a5.webp","9":"/brand-incubation/portfolio/d077b10d0d6818b2.webp","19":"/brand-incubation/portfolio/2d7e8c8ed9468657.webp","24":"/brand-incubation/portfolio/f3d213c59f387dc8.webp","25":"/brand-incubation/portfolio/71612d6136d4763d.webp","26":"/brand-incubation/portfolio/d37c233319ac42a5.webp","27":"/brand-incubation/portfolio/scene-27-r1.webp","28":"/brand-incubation/portfolio/scene-28-r1.webp","29":"/brand-incubation/portfolio/1253fdf87269d6d1.webp","30":"/brand-incubation/portfolio/scene-30-r1.webp","31":"/brand-incubation/portfolio/6fe82ae938f1be0e.webp","32":"/brand-incubation/portfolio/scene-32-r1.webp","33":"/brand-incubation/portfolio/7045148c2467bfb8.webp","34":"/brand-incubation/portfolio/f523c8645c2cd69c.webp","36":"/brand-incubation/portfolio/7095650bf3890b89.webp","43":"/brand-incubation/portfolio/c4d064038ae47360.webp","44":"/brand-incubation/portfolio/f96f34b712624bec.webp","45":"/brand-incubation/portfolio/8ebde4f70d268bad.webp","50":"/brand-incubation/portfolio/3b77880b784593e5.webp","52":"/brand-incubation/portfolio/686314011ccfa4ed.webp","54":"/brand-incubation/portfolio/f4de10ae5e1440c0.webp","56":"/brand-incubation/portfolio/cfb6a95805a2aec7.webp","57":"/brand-incubation/portfolio/279e7e807ca129e2.webp","59":"/brand-incubation/portfolio/7144920616f8037f.webp","60":"/brand-incubation/portfolio/b5fd79bd98dc6be0.webp","61":"/brand-incubation/portfolio/8a462fb6b9c9c779.webp","62":"/brand-incubation/portfolio/69311255203fd463.webp","100":"/brand-incubation/portfolio/d8045004e31d37f8.mp4","110":"/brand-incubation/portfolio/cbcf269fe9b090d2.webp","111":"/brand-incubation/portfolio/cf3b6e80820bfefa.webp","112":"/brand-incubation/portfolio/87529aecd142e276.webp","113":"/brand-incubation/portfolio/6dcc44ca93341937.webp","114":"/brand-incubation/portfolio/b71660d2dbd5dd76.webp","115":"/brand-incubation/portfolio/50e2d6c02b4dfd69.webp","116":"/brand-incubation/portfolio/scene-116-r1.webp","117":"/brand-incubation/portfolio/scene-117-r1.webp","118":"/brand-incubation/portfolio/65ad72c1e7a24473.webp","121":"/brand-incubation/portfolio/843554009fab4ae0.webp","122":"/brand-incubation/portfolio/089bc930522ff64a.webp","130":"/brand-incubation/portfolio/scene-130-r1.webp","131":"/brand-incubation/portfolio/scene-131-r1.webp","132":"/brand-incubation/portfolio/scene-132-r1.webp","140":"/brand-incubation/portfolio/60baf6bda4da8947.jpg","141":"/brand-incubation/portfolio/a88d8d69be5f2d71.jpg","142":"/brand-incubation/portfolio/783ce5c184914434.jpg","143":"/brand-incubation/portfolio/9ae8abebe71fafd2.jpg","144":"/brand-incubation/portfolio/scene-144-r1.webp","145":"/brand-incubation/portfolio/scene-145-r1.webp","150":"/brand-incubation/portfolio/ebf31f5361568253.svg","151":"/brand-incubation/portfolio/ebc499c618ba54a6.svg","152":"/brand-incubation/portfolio/ffdce08eb2e64e7b.svg","153":"/brand-incubation/portfolio/e80d73446b6e36b9.svg","154":"/brand-incubation/portfolio/98c1994d831ba46f.png","155":"/brand-incubation/portfolio/scene-155-r1.webp","170":"/brand-incubation/portfolio/10fa8aa533c0a5c8.jpg","171":"/brand-incubation/portfolio/dd5c5242cd7c4fd1.jpg","172":"/brand-incubation/portfolio/cbbb97ed529ff9f2.jpg","173":"/brand-incubation/portfolio/21fc56e8d8537693.jpg","174":"/brand-incubation/portfolio/3ce29d9d3f514dff.jpg","175":"/brand-incubation/portfolio/f664800bdd94ee14.jpg","176":"/brand-incubation/portfolio/eae86830b459f108.jpg"},P=[["臺北市政府","/brand-incubation/portfolio/5b33ec8425d4f2d3.webp"],["新北市政府","/brand-incubation/portfolio/bd9f975e42de4226.webp"],["臺中市政府","/brand-incubation/portfolio/fb719824aa1993b0.webp"],["嘉義市政府","/brand-incubation/portfolio/1c5945c26533aa71.webp"],["科技部","/brand-incubation/portfolio/bd7e7da23c1f2a40.webp"],["中央選舉委員會","/brand-incubation/portfolio/69052837fa03ea6c.webp"],["台灣電力股份有限公司","/brand-incubation/portfolio/1fefdf2b9b0f16f5.webp"],["台灣中油股份有限公司","/brand-incubation/portfolio/ff3eb71170a7ff24.webp"],["NVIDIA","/brand-incubation/portfolio/65b2ef5985b8b074.webp"],["聯發科技股份有限公司","/brand-incubation/portfolio/b4049097c020f6ca.webp"],["國泰金融控股股份有限公司","/brand-incubation/portfolio/a54fa4ddd6012465.webp"],["旺旺集團","/brand-incubation/portfolio/240439a583f6c4a1.webp"],["Toyota","/brand-incubation/portfolio/89c7b0c8281280d7.webp"],["Volvo","/brand-incubation/portfolio/3d59385e2689721b.webp"],["Nikon","/brand-incubation/portfolio/37d5ec8accd6511f.webp"],["KONAMI","/brand-incubation/portfolio/b7d3466cfce8d0a6.webp"],["JILLSTUART","/brand-incubation/portfolio/782a2e5fdba57e2f.webp"],["COACH","/brand-incubation/portfolio/83d2f02d164a32ad.webp"],["白蘭氏","/brand-incubation/portfolio/fc16b0c0f9edfaab.webp"],["國立臺灣大學出版中心","/brand-incubation/portfolio/4744501638f9e257.webp"],["臺灣電子學位論文聯盟","/brand-incubation/portfolio/d2b1b5207c650860.webp"],["中華民國圖書館學會","/brand-incubation/portfolio/4f70c90a76c0a7e1.webp"],["新台灣人文教基金會","/brand-incubation/portfolio/042d19d411bfbd78.webp"],["新北市生命線","/brand-incubation/portfolio/e1148eb4e249e378.webp"],["錄播客／十畝之間媒體有限公司","/brand-incubation/portfolio/37ff5d8751f6a74a.webp"],["ForYou早午餐","/brand-incubation/portfolio/7282cf710e4e4e28.webp"],["泰饗食","/brand-incubation/portfolio/51418326c968cbda.webp"],["旅城驛鎮","/brand-incubation/portfolio/8b939c5b7a25e6f6.webp"],["沐寧相聲","/brand-incubation/portfolio/8b2ff6d2fb6b8f64.webp"],["原山物語","/brand-incubation/portfolio/e790a56c4bae6270.webp"],["山里十六家","/brand-incubation/portfolio/fefa6d4b28d7e3cc.webp"]],$=x=>document.querySelector(x)
 
 const list=[
 ['原山物語','Brand identity','視覺設計','從原有標誌取色，讓六款山產的包裝、產品圖與網頁延續同一套山林意象。',[140,141,142,143,34,36,44,45]],
@@ -263,9 +263,11 @@ globalThis.drawCourseIcon=function(c,icon,frame,x,y,size){
 }
 })()
 
+const glyphs=[]
 function bookmark(j){
+ if(glyphs[j])return glyphs[j]
  const c=document.createElement('canvas');c.width=c.height=240;drawCourseIcon(c.getContext('2d'),j,0,120,120,201)
- return '<div class="bookmark b'+j+'"><i></i><img class="glyph" src="'+c.toDataURL()+'" alt="">'+pic(150+j,'subject')+'<b></b></div>'
+ return glyphs[j]='<div class="bookmark b'+j+'"><i></i><img class="glyph" src="'+c.toDataURL()+'" alt="">'+pic(150+j,'subject')+'<b></b></div>'
 }
 function cutScene(n,w,h,shapes,layout,extra=''){
 let defs='<image id="original'+n+'" href="'+A[n]+'" width="'+w+'" height="'+h+'"/>'
@@ -283,28 +285,72 @@ seat:'M332 663Q385 646 438 663L435 690 441 699 434 716V788H421V775L393 778 389 7
 function art(i){return [
 ()=>pic(130,'brandseal')+'<div class="harvestTitle">山裡收成，<br>桌上六味。</div><div class="washscape">'+pic(130,'washimg')+'</div><div class="set">'+[111,113,110,112,115,114].map((n,k)=>'<div class="product p'+k+'">'+pic(n,'pack')+'</div>').join('')+'</div>',
 ()=>pic(131,'fill'),
-()=>'<img class="paperEdge" alt="" src="/brand-incubation/portfolio/749044b72ed7af4b.png">'+pic(144,'watercolor'),
+()=>'<img class="paperEdge" alt="" src="/brand-incubation/portfolio/scene-199-r1.webp">'+pic(144,'watercolor'),
 ()=>pic(117,'hills')+pic(116,'street')+pic(121,'seal')+pic(122,'calligraphy')+'<div class="lessons">'+[0,1,2,3].map(j=>'<div>'+bookmark(j)+'</div>').join('')+'</div>',
 scouts,theatreNew,
 ()=>'<div class="press">'+pic(27,'banner')+pic(32,'plan')+pic(28,'banner2')+pic(30,'badge')+'</div>',
 ()=>'',()=>''][i]()}
 
+// Keep decoded artwork ready, with neighbours ahead of distant projects.
+const prepared=new Map()
+const markup=new Map()
+function sceneArt(key){
+ if(!markup.has(key))markup.set(key,key===7?archiveArt():art(key))
+ return markup.get(key)
+}
+function prepare(key){
+ if(prepared.has(key))return prepared.get(key).ready
+ const box=document.createElement('template')
+ box.innerHTML=sceneArt(key)
+ const sources=new Set([...box.content.querySelectorAll('img,image')].map(el=>el.getAttribute('src')||el.getAttribute('href')))
+ const images=[...sources].map(src=>{
+   const img=new Image()
+   img.fetchPriority='low'
+   img.src=src
+   return img
+ })
+ const ready=Promise.allSettled(images.map(img=>img.decode()))
+ prepared.set(key,{images,ready})
+ return ready
+}
+let generation=0
+function warm(key){
+ const token=++generation,idx=items.indexOf(key),n=items.length
+ const adjacent=offset=>items[(idx+offset+n)%n]
+ const limited=navigator.connection?.saveData||/2g/.test(navigator.connection?.effectiveType||'')
+ async function queue(){
+   if(token!==generation||limited)return
+   for(const offset of [1,-1,2,-2,3,-3,4]){
+     if(token!==generation)return
+     await prepare(adjacent(offset))
+   }
+ }
+ requestAnimationFrame(()=>requestAnimationFrame(queue))
+}
 function choose(i,shift=0){id=i;let [deep,clr,hl,bg,thumb,word,kind]=spec[i],s=$('#scene'),[name,en,r,d]=list[i]
 s.style.cssText='--deep:'+deep+';--clr:'+clr+';--bg:url('+A[bg]+')'
 s.classList.toggle('archive-project',i===7)
 if(i===7){
- s.innerHTML=`<div class="visual v7"><div class="layer">${archiveArt()}</div></div>
+ s.innerHTML=`<div class="visual v7"><div class="layer">${sceneArt(i)}</div></div>
  <div class="copy"><div><div class="type"><b>05</b>Photography archive</div>
  <h1>Issac Project <span>X</span> Beyond Project</h1>
  <p>${archiveSummary}</p>
  <div class="archive-record"><strong>簡永彬與夏門的典藏足跡</strong>
  <p>2013 年，簡永彬團隊的前輩攝影家影像資料庫計畫獲國藝會補助。他也推動張才底片數位化與專書出版，並策劃鄧南光、張才與李鳴鵰聯展。</p>
  <a href="${archiveURL}" >閱讀計畫　→</a></div></div></div>`
-}else s.innerHTML='<div class="visual v'+i+'" aria-hidden="true"><div class="layer">'+art(i)+'</div></div><div class="copy"><div><div class="type"><b>0'+(items.indexOf(i)+1)+'</b>'+en+'</div><h1 class="'+(name.length>=6?'long':'')+'">'+(i===6?'選舉監察<span class="break"></span>實務研習會':name)+'</h1><div class="role">'+r+'　·　'+kind+'</div><p>'+d+'</p><a class="open" href="'+links[i]+'">查看作品<span>↗</span></a></div></div>'
+}else s.innerHTML='<div class="visual v'+i+'" aria-hidden="true"><div class="layer">'+sceneArt(i)+'</div></div><div class="copy"><div><div class="type"><b>0'+(items.indexOf(i)+1)+'</b>'+en+'</div><h1 class="'+(name.length>=6?'long':'')+'">'+(i===6?'選舉監察<span class="break"></span>實務研習會':name)+'</h1><div class="role">'+r+'　·　'+kind+'</div><p>'+d+'</p><a class="open" href="'+links[i]+'">查看作品<span>↗</span></a></div></div>'
 $('.switch span').textContent='0'+(items.indexOf(i)+1)+' / 0'+items.length
-renderPicks(i,shift)}
+renderPicks(i,shift)
+ warm(i)
+}
 function step(k){choose(items[(items.indexOf(id)+k+items.length)%items.length],k)}
 const roster=$('.roster')
+function hint(e){
+ const card=e.target.closest('[data-choose]')
+ if(card&&!navigator.connection?.saveData)prepare(+card.dataset.choose)
+}
+roster.addEventListener('pointerover',hint)
+roster.addEventListener('focusin',hint)
 const picks=items.map((i,j)=>{
  const button=document.createElement('button')
  button.className='pick'
