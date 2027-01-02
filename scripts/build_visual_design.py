@@ -108,7 +108,7 @@ def optimize_html(html, relative, delivery):
             sizes = '(max-width:600px) 240px, 380px'
         elif original.endswith(('election-2026-delegation.png', 'election-2026-credential.png')):
             sizes = '(max-width:600px) 160px, 360px'
-        elif 'banner-centered' in original or 'project-views' in original:
+        elif 'work-key' in html[:match.start()].rsplit('<figure', 1)[-1] or 'banner-centered' in original or 'project-views' in original:
             factor = 2 if 'project-views' in original else 1
             sizes = f'(max-width:600px) calc((100vw - 40px)*{factor}), (max-width:900px) calc((100vw - 64px)*{factor}), (min-width:1216px) {1120*factor}px, calc((100vw - 96px)*{factor})'
         else:

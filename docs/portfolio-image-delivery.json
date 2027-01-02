@@ -1,5 +1,28 @@
 {
   "images": {
+    "/brand-incubation/portfolio/3f6ec14688934884.png": {
+      "width": 1400,
+      "height": 800,
+      "originalBytes": 1430523,
+      "sourceSHA256": "3f6ec14688934884a239a836f2767ed77bc3f6cb4a629eebd99b2041fb1e65dd",
+      "variants": [
+        {
+          "url": "/brands/assets/portfolio-media/lifeline-key-640.webp",
+          "width": 640,
+          "bytes": 238210
+        },
+        {
+          "url": "/brands/assets/portfolio-media/lifeline-key-960.webp",
+          "width": 960,
+          "bytes": 524504
+        },
+        {
+          "url": "/brands/assets/portfolio-media/lifeline-key-1400.webp",
+          "width": 1400,
+          "bytes": 1080378
+        }
+      ]
+    },
     "/brands/assets/luluka-classic-wordmark-20261017.png": {
       "width": 1400,
       "height": 229,
